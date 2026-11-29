@@ -142,8 +142,17 @@ smart:         # 整句輸入模式設置，在 top_translator 中被調用
   max_word_length: 10
   max_sentences: 2
 
+translator:
+  dictionary: moran_simp
+  db_class: tabledb
+  enable_charset_filter: false
+  enable_sentence: false
+  enable_completion: false
+  enable_user_dict: false
+  initial_quality: 100000
+
 fixed:         # 固頂輸入模式設置，在 top_translator 中被調用
-  dictionary: moran_fixed_simp
+  dictionary: moran_simp
   initial_quality: 100
   enable_completion: false
   enable_sentence: false
@@ -434,7 +443,7 @@ moran:
   quick_code_hint_skip_chars: false
 
   # 輸入四碼時，如果簡碼碼表中含有對應條目，則放置在第二選項。
-  inject_fixed_chars: false   # 是否輸出簡碼碼表單字，例：輸入 jwrg 時，次選爲「佳」
+  inject_fixed_chars: true   # 是否輸出簡碼碼表單字，例：輸入 jwrg 時，次選爲「佳」
   inject_fixed_words: true    # 是否輸出簡碼碼表詞語，例：輸入 lmsd 時，次選爲「兩面三刀」
   # (僅*動詞模式*) 是否優先輸出單字或詞組
   inject_prioritize: "any"    # char 優先單字, word 優先詞組，其他取值理解爲按碼表順序
