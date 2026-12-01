@@ -463,6 +463,10 @@ import_tables:
 极	ji
 所以	sy
 所有	sy
+不	b	buad
+把	b
+吧	ba
+拔	ba
 # newwords
 啊	a	aaka
 阿	aa
@@ -1485,10 +1489,6 @@ AVL树	avlu
 暗自神伤	azuu
 爱咋咋地	azzd
 爱咋咋的	azzd
-不	b	buad
-吧	b
-把	ba
-拔	ba
 巴	baa
 疤	bab
 爸爸	baba
