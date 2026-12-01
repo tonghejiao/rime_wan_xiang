@@ -1,0 +1,1674 @@
+﻿__build_info:
+  rime_version: 1.16.1
+  timestamps:
+    "简纯+.trime": 1777685930
+    "简纯+.trime.custom": 0
+android_keys:
+  action:
+    command: "命令"
+    commit: "上屏"
+    option: "參數"
+    select: "選擇"
+    send: "按鍵"
+    text: "文字"
+    toggle: "狀態"
+  property:
+    functional: "功能鍵"
+    gap: "間隔"
+    height: "高度"
+    hint: "提示"
+    label: "標籤"
+    preview: "預覽"
+    repeatable: "連續按鍵"
+    shift_lock: "Shift鎖定"
+    states: "狀態標籤"
+    width: "寬度"
+  when:
+    ascii: "西文標籤"
+    click: "單按"
+    combo: "並擊"
+    composing: "輸入狀態標籤"
+    has_menu: "選單標籤"
+    long_click: "長按"
+    paging: "翻頁標籤"
+    swipe_down: "下滑"
+    swipe_left: "左滑"
+    swipe_right: "右滑"
+    swipe_up: "上滑"
+name: "简纯+"
+author: amzxyz
+conf:
+  bottom:
+    "keys/+": [{ width: 10 }, { height: 5 }]
+  menu_height: 32
+  num:
+    height: 55
+    key_press_offset_x: 2
+    key_press_offset_y: 2
+    "keys/+": [{ height: 10, width: 0 }]
+    round_corner: 6
+  num_height:
+    height: 72
+  num_line:
+    height: 30
+    hilited_key_back_color: hilited_main_back_color
+    key_back_color: off_key_back_color
+    width: 10
+  sym:
+    ascii_mode: 1
+    author: amzxyz
+    horizontal_gap: 0
+    key_press_offset_x: 3
+    key_press_offset_y: 3
+    round_corner: 0
+    vertical_gap: 0
+    width: 12
+    "keys/+": [{ width: 0 }, { height: 1 }]
+  sym_bottom: 5
+  sym_bottom_switch: 10
+  sym_height: 26
+  sym_long_text_size: 20
+  ywz:
+    ascii_mode: 1
+    author: amzxyz
+    height: 60
+    horizontal_gap: 0
+    key_press_offset_x: 3
+    key_press_offset_y: 3
+    round_corner: 0
+    vertical_gap: 0
+    width: 28
+fallback_colors:
+  border_color: back_color
+  candidate_separator_color: back_color
+  candidate_text_color: hilited_text_color
+  comment_text_color: candidate_text_color
+  enter_back_color: on_key_back_color
+  enter_sym_back_color: off_sym_back_color
+  enter_sym_text_color: on_key_text_color
+  enter_symbol_color: enter_text_color
+  enter_text_color: on_key_text_color
+  hilited_back_color: back_color
+  hilited_candidate_back_color: back_color
+  hilited_candidate_text_color: text_color
+  hilited_comment_text_color: hilited_candidate_text_color
+  hilited_enter_back_color: hilited_on_key_back_color
+  hilited_enter_sym_back_color: hilited_off_sym_back_color
+  hilited_key_back_color: back_color
+  hilited_key_symbol_color: key_symbol_color
+  hilited_key_text_color: key_text_color
+  hilited_main_back_color: back_color
+  hilited_menu_back_color: key_back_color
+  hilited_menu_text_color: enter_sym_back_color
+  hilited_off_key_back_color: main_back_color
+  hilited_off_key_text_color: off_key_text_color
+  hilited_off_sym_back_color: key_back_color
+  hilited_off_sym_text_color: hilited_off_key_text_color
+  hilited_on_key_back_color: off_key_back_color
+  hilited_on_key_text_color: on_key_text_color
+  hilited_space_back_color: hilited_main_back_color
+  hilited_text_color: text_color
+  key_back_color: back_color
+  key_border_color: back_color
+  key_symbol_color: comment_text_color
+  key_text_color: candidate_text_color
+  keyboard_back_color: back_color
+  label_color: hilited_text_color
+  main_back_color: back_color
+  menu_back_color: off_sym_back_color
+  menu_text_color: off_sym_text_color
+  off_key_back_color: hilited_main_back_color
+  off_key_symbol_color: off_key_text_color
+  off_key_text_color: key_text_color
+  off_sym_back_color: hilited_key_back_color
+  off_sym_fy_text_color: hilited_off_sym_back_color
+  off_sym_text_color: off_key_text_color
+  on_key_back_color: hilited_off_key_back_color
+  on_key_text_color: hilited_key_text_color
+  preview_back_color: back_color
+  preview_text_color: key_text_color
+  shadow_color: back_color
+  space_back_color: main_back_color
+  text_back_color: back_color
+liquid_keyboard:
+  ascii:
+    keys: ",.?!:;/\\|*-+=^$`'\"^~@#%&()[]{}_"
+    name: "英文"
+    type: SINGLE
+  author: amzxyz
+  candidate:
+    name: "候选"
+    type: CANDIDATE
+  clipboard:
+    name: "剪贴"
+    type: CLIPBOARD
+  cn:
+    keys:
+      [
+        "，",
+        "。",
+        "？",
+        "！",
+        "：",
+        "；",
+        "、",
+        "“",
+        "”",
+        "‘",
+        "’",
+        "·",
+        "……",
+        { click: "-" },
+        { click: "——", label: "破折" },
+        "（",
+        "）",
+        "【",
+        "】",
+        "《",
+        "》",
+        "［",
+        "］",
+        "｛",
+        "｝",
+        "「",
+        "」",
+        "『",
+        "』",
+        "～",
+      ]
+    name: "中文"
+    type: SINGLE
+  collection:
+    name: "收藏"
+    type: COLLECTION
+  draft:
+    name: "草稿"
+    type: DRAFT
+  emoji:
+    keys: "😂😀😃😄😁😆😅🤣🙂🙃🫠😉😊😇🥰😍🤩😘😗☺😚😙🥲😋😛😜🤪😝🤑🤗🤭🫢🫣🤫🤔🫡🤐🤨😐😑😶🫥😏😒🙄😬🤥😌😔😪🤤😴😷🤒🤕🤢🤮🤧🥵🥶🥴😵🤯🤠🥳🥸😎🤓🧐😕🫤😟🙁☹😮😯😲😳🥺🥹😦😧😨😰😥😢😭😱😖😣😞😓😩😫🥱😤😡😠🤬😈👿💀☠💩🤡👹👺👻👽👾🤖😺😸😹😻😼😽🙀😿😾🙈🙉🙊💌💘💝💖💗💓💞💕💟❣💔❤🧡💛💚💙💜🤎🖤🤍💋💯💢💥💫💦💨🕳💬🗨🗯💭💤👋🤚🖐✋🖖🫱🫲🫳🫴👌🤌🤏✌🤞🫰🤟🤘🤙👈👉👆🖕👇☝🫵👍👎✊👊🤛🤜👏🙌🫶👐🤲🤝🙏✍💅🤳💪🦾🦿🦵🦶👂🦻👃🧠🫀🫁🦷🦴👀👁👅👄🫦👶🧒👦👧🧑👱👨🧔👩🧓👴👵🙍🙎🙅🙆💁🙋🧏🙇🤦🤷👮🕵💂🥷👷🫅🤴👸👳👲🧕🤵👰🤰🫃🫄🤱👼🎅🤶🦸🦹🧙🧚🧛🧜🧝🧞🧟🧌💆💇🚶🧍🧎🏃💃🕺🕴👯🧖🧗🤺🏇⛷🏂🏌🏄🚣🏊⛹🏋🚴🚵🤸🤼🤽🤾🤹🧘🛀🛌👭👫👬💏💑👪🗣👤👥🫂👣🏻🏼🏽🏾🏿🦰🦱🦳🦲🐵🐒🦍🦧🐶🐕🦮🐩🐺🦊🦝🐱🐈🦁🐯🐅🐆🐴🐎🦄🦓🦌🦬🐮🐂🐃🐄🐷🐖🐗🐽🐏🐑🐐🐪🐫🦙🦒🐘🦣🦏🦛🐭🐁🐀🐹🐰🐇🐿🦫🦔🦇🐻🐨🐼🦥🦦🦨🦘🦡🐾🦃🐔🐓🐣🐤🐥🐦🐧🕊🦅🦆🦢🦉🦤🪶🦩🦚🦜🐸🐊🐢🦎🐍🐲🐉🦕🦖🐳🐋🐬🦭🐟🐠🐡🦈🐙🐚🪸🐌🦋🐛🐜🐝🪲🐞🦗🪳🕷🕸🦂🦟🪰🪱🦠💐🌸💮🪷🏵🌹🥀🌺🌻🌼🌷🌱🪴🌲🌳🌴🌵🌾🌿☘🍀🍁🍂🍃🪹🪺🍄🍇🍈🍉🍊🍋🍌🍍🥭🍎🍏🍐🍑🍒🍓🫐🥝🍅🫒🥥🥑🍆🥔🥕🌽🌶🫑🥒🥬🥦🧄🧅🥜🫘🌰🍞🥐🥖🫓🥨🥯🥞🧇🧀🍖🍗🥩🥓🍔🍟🍕🌭🥪🌮🌯🫔🥙🧆🥚🍳🥘🍲🫕🥣🥗🍿🧈🧂🥫🍱🍘🍙🍚🍛🍜🍝🍠🍢🍣🍤🍥🥮🍡🥟🥠🥡🦀🦞🦐🦑🦪🍦🍧🍨🍩🍪🎂🍰🧁🥧🍫🍬🍭🍮🍯🍼🥛☕🫖🍵🍶🍾🍷🍸🍹🍺🍻🥂🥃🫗🥤🧋🧃🧉🧊🥢🍽🍴🥄🔪🫙🏺🌍🌎🌏🌐🗺🗾🧭🏔⛰🌋🗻🏕🏖🏜🏝🏞🏟🏛🏗🧱🪨🪵🛖🏘🏚🏠🏡🏢🏣🏤🏥🏦🏨🏩🏪🏫🏬🏭🏯🏰💒🗼🗽⛪🕌🛕🕍⛩🕋⛲⛺🌁🌃🏙🌄🌅🌆🌇🌉♨🎠🛝🎡🎢💈🎪🚂🚃🚄🚅🚆🚇🚈🚉🚊🚝🚞🚋🚌🚍🚎🚐🚑🚒🚓🚔🚕🚖🚗🚘🚙🛻🚚🚛🚜🏎🏍🛵🦽🦼🛺🚲🛴🛹🛼🚏🛣🛤🛢⛽🛞🚨🚥🚦🛑🚧⚓🛟⛵🛶🚤🛳⛴🛥🚢✈🛩🛫🛬🪂💺🚁🚟🚠🚡🛰🚀🛸🛎🧳⌛⏳⌚⏰⏱⏲🕰🕛🕧🕐🕜🕑🕝🕒🕞🕓🕟🕔🕠🕕🕡🕖🕢🕗🕣🕘🕤🕙🕥🕚🕦🌑🌒🌓🌔🌕🌖🌗🌘🌙🌚🌛🌜🌡☀🌝🌞🪐⭐🌟🌠🌌☁⛅⛈🌤🌥🌦🌧🌨🌩🌪🌫🌬🌀🌈🌂☂☔⛱⚡❄☃⛄☄🔥💧🌊🎃🎄🎆🎇🧨✨🎈🎉🎊🎋🎍🎎🎏🎐🎑🧧🎀🎁🎗🎟🎫🎖🏆🏅🥇🥈🥉⚽⚾🥎🏀🏐🏈🏉🎾🥏🎳🏏🏑🏒🥍🏓🏸🥊🥋🥅⛳⛸🎣🤿🎽🎿🛷🥌🎯🪀🪁🎱🔮🪄🎮🕹🎰🎲🧩🧸🪅🪩🪆♠♥♦♣♟🃏🀄🎴🔫🎭🖼🎨🧵🪡🧶🪢👓🕶🥽🥼🦺👔👕👖🧣🧤🧥🧦👗👘🥻🩱🩲🩳👙👚👛👜👝🛍🎒🩴👞👟🥾🥿👠👡🩰👢👑👒🎩🎓🧢🪖⛑📿💄💍💎🔇🔈🔉🔊📢📣📯🔔🔕🎼🎵🎶🎙🎚🎛🎤🎧📻🎷🪗🎸🎹🎺🎻🪕🥁🪘📱📲☎📞📟📠🔋🪫🔌💻🖥🖨⌨🖱🖲💽💾💿📀🧮🎥🎞📽🎬📺📷📸📹📼🔍🔎🕯💡🔦🏮🪔📔📕📖📗📘📙📚📓📒📃📜📄📰🗞📑🔖🏷💰🪙💴💵💶💷💸💳🧾💹✉📧📨📩📤📥📦📫📪📬📭📮🗳✏✒🖋🖊🖌🖍📝💼📁📂🗂📅📆🗒🗓📇📈📉📊📋📌📍📎🖇📏📐✂🗃🗄🗑🔒🔓🔏🔐🔑🗝💣🔨🪓⛏⚒🛠🗡⚔🪃🏹🛡🪚🔧🪛🔩⚙🗜⚖🦯🔗⛓🪝🧰🧲🪜⚗🧪🧫🧬🔬🔭📡💉🩸💊🩹🩼🩺🩻🚪🛗🪞🪟🛏🛋🪑🚽🪠🚿🛁🪤🪒🧴🧷🧹🧺🧻🪣🧼🫧🪥🧽🧯🛒🧿🪬🚬⚰🪦⚱🗿🪧🪪🏧🚮🚰♿🚹🚺🚻🚼🚾🛂🛃🛄🛅⚠🚸⛔🚫🚳🚭🚯🚱🚷📵🔞☢☣⬆↗➡↘⬇↙⬅↖↕↔↩↪⤴⤵🔃🔄🔙🔚🔛🔜🔝🛐⚛🕉✡☸☯✝☦☪☮🕎🔯♈♉♊♋♌♍♎♏♐♑♒♓⛎🔀🔁🔂▶⏩⏭⏯◀⏪⏮🔼⏫🔽⏬⏸⏹⏺⏏🎦🔅🔆📶📳📴♀♂⚧✖➕➖➗🟰♾‼⁉❓❔❕❗〰💱💲⚕♻⚜🔱📛🔰⭕✅☑✔❌❎➰➿〽✳✴❇©®™🔟🔠🔡🔢🔣🔤🅰🆎🅱🆑🆒🆓ℹ🆔Ⓜ🆕🆖🅾🆗🅿🆘🆙🆚🈁🈂🈷🈶🈯🉐🈹🈚🈲🉑🈸🈴🈳㊗㊙🈺🈵🔴🟠🟡🟢🔵🟣🟤⚫⚪🟥🟧🟨🟩🟦🟪🟫⬛⬜◼◻◾◽▪▫🔶🔷🔸🔹🔺🔻💠🔘🔳🔲🏁🚩🎌🏴🏳"
+    name: emoji
+    type: SINGLE
+  fixed_key_bar: # 固定按键条
+    position: right # 摆放位置（在滚动区域的……） top|bottom|left|right
+    keys: # 按键（显示名称为对应的label，不能放太多）
+      - liquid_keyboard_exit
+      - space1
+      - BackSpace
+      - Return1
+  history:
+    name: "常用"
+    type: HISTORY
+  key_height: 60
+  key_height_land: 50
+  keyboards:
+    - emoji
+    - history
+    - clipboard
+    - math
+    - ascii
+    - cn
+    - collection
+    - draft
+    - list
+    - ids
+    - symbol
+    - tabs
+    - pinyin
+    - script_symbols
+    - jp
+    - grease
+    - rusa
+    - korea
+    - lation
+    - yinbiao
+    - unit
+    - yanwenzi
+    - combing
+    - candidate
+  list:
+    keys: "①②③④⑤⑥⑦⑧⑨⑩⒈⒉⒊⒋⒌⒍⒎⒏⒐⒑⒒⒓⒔⒕⒖⒗⒘⒙⒚⒛⑴⑵⑶⑷⑸⑹⑺⑻⑼⑽⑾⑿⒀⒁⒂⒃⒄⒅⒆⒇㈠㈡㈢㈣㈤㈥㈦㈧㈨㈩➊➋➌➍➎➏➐➑➒➓㊀㊁㊂㊃㊄㊅㊆㊇㊈㊉ⅰⅱⅲⅳⅴⅵⅶⅷⅸⅹⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ"
+    name: "序号"
+    type: SINGLE
+  margin_x: 0
+  math:
+    keys: "≈＝≠≌<>≤≥≡()[]{}-+±×*/÷&∥%‰‱°′″∫∮∯∬∭∰∞∑∧∏∈∵∴⊥∝∨∪•√〒∝∽∈∩∧⊙⌒∥∟∣∂∆∞≌∉∪∨⊕⊿⊥∠∫∬∭"
+    name: "数学"
+    type: SINGLE
+  pinyin:
+    keys: "āáǎàōóēéěèǒòīíǐìūúǖǘǚǜǔùêüńňㄚㄛㄜㄧㄨㄩㄝㄞㄟㄠㄡㄢㄣㄤㄥㄦㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖㄗㄘㄙ"
+    name: "拼音"
+    type: SINGLE
+  row: 6
+  row_land: 5
+  single_width: 55
+  symbol:
+    keys: "△▽○◇□☆▲▼●◆■★▷◁▶◀♻♲†⚝✡⚹✦✸✹￼�×⌫☑☒✅❎✔✘✓✗☀☼☽☾◑◐㏂㏘☭♀♂☹☻☠☜☝☞☚☟☛▪•‥…∷※♩♪♫♬§°♭♯♮‖¶№◎¤۞℗®©卍卐℡™㏇Φ⇦⇧⇨⇩⇪↖↑↗←↔→↙↓↘⇄⇅⇆⇤↩⇥▸◂▴▾◤◥◣◢㊤㊧㊥㊨㊦❏❐◲〼▢▣↶✁↷✍⏍ϟ📝✎✆☱☰☴⚿⛮⚙☲☯☵⛶☩☐☳☷☶💬🗨⟲ღ✈☂🎤🌐🔍"
+    name: "特殊"
+    type: SINGLE
+  unit:
+    keys: "℃¥$€฿￡㎡m³℉￥£￠₠¹²³⁴⁵ⁿ⁶⁷⁸⁹⁰ˣ⁺⁻⁼⁽⁾½⅓¼⅔¾₁₂₃₄₅ₙ₆₇₈₉₀ₓ₊₋₌₍₎℅"
+    name: "单位"
+    type: SINGLE
+  vertical_gap: 1
+preedit:
+  foreground:
+    font_size: 16
+  horizontal_padding: 8
+  top_end_radius: 4
+colors:
+  1: &color1 0xff000000 
+  2: &color2 0xffffffff 
+  3: &color3 0xffe1e3e7 
+  4: &color4 0xffacb2c2 
+  5: &color5 0xff131313 
+  6: &color6 0xff3266a0 
+  7: &color7 0x00 
+  8: &color8 0xff838383 
+  9: &color9 0xFF007BD8
+  
+#配色方案
+preset_color_schemes:
+  default:
+    author: amzxyz
+    back_color: 0xEDEDED
+    comment_text_color: 0x808080
+    enter_back_color: *color9
+    enter_sym_back_color: 0x2090FF
+    enter_symbol_color: 0xFFFFFF
+    enter_text_color: *color2
+    hilited_enter_back_color: *color6
+    hilited_enter_sym_back_color: 0x047BD8
+    hilited_main_back_color: *color3
+    hilited_off_key_back_color: *color4
+    hilited_off_sym_back_color: 0xC1C4CD
+    hilited_on_key_back_color: *color9
+    hilited_space_back_color: *color3
+    hilited_text_color: 0x333333
+    key_back_color: 0xFFFFFF
+    main_back_color: *color2
+    name: "简蓝"
+    off_key_back_color: *color3
+    on_key_back_color: *color9
+    on_key_text_color: 0xFFFFFF
+    space_back_color: *color2
+    text_color: 0x047BD8
+preset_keyboards:
+  default:
+    ascii_mode: 0
+    author: amzxyz
+    horizontal_gap: 2
+    key_hint_offset_x: 0
+    key_hint_offset_y: "-1"
+    key_press_offset_x: 2
+    key_press_offset_y: 2
+    key_symbol_offset_x: 9
+    keys:
+      [
+        {
+          click: q,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "!",
+          hint: "1",
+          swipe_down: "1",
+          width: 10,
+        },
+        {
+          click: w,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "@",
+          hint: "2",
+          swipe_down: "2",
+          width: 10,
+        },
+        {
+          click: e,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "#",
+          hint: "3",
+          swipe_down: "3",
+          width: 10,
+        },
+        {
+          click: r,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "$",
+          hint: "4",
+          swipe_down: "4",
+          width: 10,
+        },
+        {
+          click: t,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "%",
+          hint: "5",
+          swipe_down: "5",
+          width: 10,
+        },
+        {
+          click: y,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "^",
+          hint: "6",
+          swipe_down: "6",
+          width: 10,
+        },
+        {
+          click: u,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "&",
+          hint: "7",
+          swipe_down: "7",
+          width: 10,
+        },
+        {
+          click: i,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "*",
+          hint: "8",
+          swipe_down: "8",
+          width: 10,
+        },
+        {
+          click: o,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "(",
+          hint: "9",
+          swipe_down: "9",
+          width: 10,
+        },
+        {
+          click: p,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: ")",
+          hint: "0",
+          swipe_down: "0",
+          width: 10,
+        },
+        { width: 5 },
+        {
+          click: a,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: select_all,
+          width: 10,
+        },
+        {
+          click: s,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: pozhe,
+          width: 10,
+        },
+        {
+          click: d,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "-",
+          width: 10,
+        },
+        {
+          click: f,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "+",
+          width: 10,
+        },
+        {
+          click: g,
+          hilited_key_back_color: hilited_main_back_color,
+          hint: "<ɪ>",
+          key_back_color: main_back_color,
+          long_click: "=",
+          swipe_down: kb_edit,
+          width: 10,
+        },
+        {
+          click: h,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "\\",
+          width: 10,
+        },
+        {
+          click: j,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: ":",
+          width: 10,
+        },
+        {
+          click: k,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: '"',
+          width: 10,
+        },
+        {
+          click: l,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "'",
+          width: 10,
+        },
+        {
+          click: Shift_L,
+          long_click: Shift_L1,
+          key_back_color: off_key_back_color,
+          width: 15,
+        },
+        {
+          click: z,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: rev,
+          width: 10,
+        },
+        {
+          click: x,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: cut,
+          width: 10,
+        },
+        {
+          click: c,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: copy,
+          width: 10,
+        },
+        {
+          click: v,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: paste,
+          width: 10,
+        },
+        {
+          click: b,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "<",
+          width: 10,
+        },
+        {
+          click: n,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: ">",
+          width: 10,
+        },
+        {
+          click: m,
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          long_click: "`",
+          width: 10,
+        },
+        {
+          click: BS,
+          key_back_color: off_key_back_color,
+          swipe_up:  Escape,
+          swipe_down: ClearBefore,
+          width: 15,
+        },
+        {
+          click: Control_L,
+          long_click: Ctrl_Lock,
+          key_back_color: off_key_back_color,
+          key_symbol_offset_x: 0,
+          width: 11,
+        },
+        {
+          click: Keyboard_number,
+          height: 50,
+          hilited_key_symbol_color: off_key_symbol_color,
+          key_back_color: off_key_back_color,
+          key_symbol_color: off_key_symbol_color,
+          key_symbol_offset_x: 0,
+          width: 11,
+        },
+        {
+          click: ",",
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          label: ",",
+          long_click: ".",
+          width: 10,
+        },
+        {
+          click: space,
+          hilited_key_back_color: hilited_space_back_color,
+          key_back_color: space_back_color,
+          key_symbol_offset_x: 0,
+          swipe_down: liquid_keyboard_clipboard,
+          swipe_up: Clear,
+          width: 32,
+        },
+        {
+          click: ";",
+          hilited_key_back_color: hilited_main_back_color,
+          key_back_color: main_back_color,
+          label: ";",
+          long_click: "?",
+          width: 10,
+        },
+        {
+          click: xiegang,
+          hilited_key_symbol_color: off_key_symbol_color,
+          key_back_color: off_key_back_color,
+          key_symbol_color: off_key_symbol_color,
+          key_symbol_offset_x: 0,
+          width: 11,
+        },
+        {
+          click: Return,
+          hilited_key_back_color: hilited_enter_back_color,
+          hilited_key_symbol_color: enter_symbol_color,
+          hilited_key_text_color: enter_text_color,
+          key_back_color: enter_back_color,
+          key_symbol_color: enter_symbol_color,
+          key_symbol_offset_x: 0,
+          key_text_color: enter_text_color,
+          swipe_up: CommitScriptText,
+          width: 15,
+        },
+        { click: IME_switch, width: 18, __include: styl/bottom_key },
+        { click: Tab, width: 16, __include: styl/bottom_key },
+        { click: Left, swipe_up: Home, width: 16, __include: styl/bottom_key },
+        { click: Down, swipe_up: "Control+End", width: 18, __include: styl/bottom_key },
+        { click: Up, swipe_up: "Control+Home", width: 16, __include: styl/bottom_key },
+        { click: Right, swipe_up: End, width: 16, __include: styl/bottom_key },
+      ]
+    label_transform: uppercase
+    lock: true
+    name: "26键"
+    vertical_gap: 3
+  edit:
+    ascii_mode: 0
+    author: amzxyz
+    height: 72
+    key_press_offset_x: 2
+    key_press_offset_y: 2
+    keys:
+      [
+        {
+          click: leftyi,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: select_all,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: Up,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: cut,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: Back,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: rightyi,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: Left,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: Shift_L,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          key_back_color: off_sym_back_color,
+          label: "选择",
+        },
+        {
+          click: Right,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: Delete,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: top1,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: copy,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: Down,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: paste,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: BackSpace,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: Home,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: End,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: rev1,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: chongzhi,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        {
+          click: Return1,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        { click: IME_switch, width: 18, __include: styl/bottom_key },
+        { click: Tab, width: 16, __include: styl/bottom_key },
+        { click: Left, swipe_up: Home, width: 16, __include: styl/bottom_key },
+        { click: Down, swipe_up: "Control+End", width: 18, __include: styl/bottom_key },
+        { click: Up, swipe_up: "Control+Home", width: 16, __include: styl/bottom_key },
+        { click: Right, swipe_up: End, width: 16, __include: styl/bottom_key },
+      ]
+    name: "编辑"
+    round_corner: 6
+    width: 20
+  number:
+    ascii_mode: 1
+    author: amzxyz
+    height: 100
+    horizontal_gap: 0
+    keys:
+      [
+        { click: "{}{Left}", long_click: "^" },
+        { click: "+", long_click: "%" },
+        { click: 1 },
+        { click: 2 },
+        { click: 3 },
+        {
+          click: Back,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        { click: "[]{Left}" },
+        { click: "-", long_click: "±" },
+        { click: 4 },
+        { click: 5 },
+        { click: 6 },
+        {
+          click: Delete,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        { click: "(){Left}"  },
+        { click: "*", long_click: "×" },
+        { click: 7 },
+        { click: 8 },
+        { click: 9 },
+        {
+          click: BackSpace,
+          hilited_key_back_color: hilited_off_sym_back_color,
+          hilited_key_text_color: hilited_off_sym_text_color,
+          key_back_color: off_sym_back_color,
+          key_text_color: off_sym_text_color,
+        },
+        { click: "="  },
+        { click: "/", long_click: "÷" },
+        { click: space2, long_click: paste },
+        { click: 0 },
+        { click: . },
+        {
+          click: Return,
+          hilited_key_back_color: hilited_enter_sym_back_color,
+          hilited_key_text_color: enter_sym_text_color,
+          key_back_color: enter_sym_back_color,
+          key_text_color: enter_sym_text_color,
+        },
+        { click: IME_switch, width: 18, __include: styl/bottom_key },
+        { click: Left, width: 16, __include: styl/bottom_key },
+        { click: fancha, width: 16, __include: styl/bottom_key },
+        { click: zaoci, width: 16, __include: styl/bottom_key },
+        { click: Right, width: 16, __include: styl/bottom_key },
+        { click: Hide, width: 18, __include: styl/bottom_key },
+      ]
+    name: "数字"
+    round_corner: 0
+    vertical_gap: 0
+    width: 16.6
+preset_keys:
+  BRIGHTNESS_DOWN:
+    label: "亮度-"
+    send: BRIGHTNESS_DOWN
+  BRIGHTNESS_UP:
+    label: "亮度+"
+    send: BRIGHTNESS_UP
+  BS:
+    label: "ic@backspace_outline" 
+    repeatable: true
+    send: BackSpace
+  Back:
+    label: "返回"
+    select: .default
+    send: Eisu_toggle
+  Back_icon:
+    label: "ic@arrow-left"
+    select: .default
+    send: Eisu_toggle
+  Back1:
+    label: "🔽"
+    send: BACK
+  BackSpace:
+    label: "退格"
+    repeatable: true
+    send: BackSpace
+  BackToPreviousSyllable:
+    label: "删音节"
+    send: "Control+BackSpace"
+  Baidu:
+    command: run
+    label: "百度"
+    option: "https://www.baidu.com/s?wd=%4$s"
+  CALCULATOR:
+    label: "计算机"
+    send: CALCULATOR
+  CALENDAR:
+    label: "日历"
+    send: CALENDAR
+  CONTACTS:
+    label: "电话簿"
+    send: CONTACTS
+  Candidate_switch:
+    send: Mode_switch
+    states: ["有候选", "无候选"]
+    toggle: _hide_candidate
+  Charset_switch:
+    send: Mode_switch
+    states: ["常用", "增广"]
+    toggle: extended_charset
+  ChineseDate:
+    command: date
+    label: "农历"
+    option: "zh_CN@calendar=chinese"
+  Clear:
+    label: "清除"
+    text: "{Control+a}{BackSpace}"
+  ClearBefore:
+    label: "删前"
+    text: "{Shift+Home}{BackSpace}"     # 选中光标前全部 + 删除
+  Color_switch:
+    label: "✿"
+    send: PROG_RED
+  Comment_switch:
+    send: Mode_switch
+    states: ["有注释", "无注释"]
+    toggle: _hide_comment
+  CommitComment:
+    label: "编码"
+    send: "Control+Shift+Return"
+  CommitHomepage:
+    commit: "https://github.com/osfans/trime"
+    label: "同文网址"
+  CommitRawInput:
+    label: "编码"
+    send: "Control+Return"
+  CommitScriptText:
+    label: "✍"
+    send: "Shift+Return"
+  Date:
+    command: date
+    label: "日期"
+    option: "yyyy-MM-dd"
+  Delete:
+    label: Del
+    send: Delete
+  DeleteCandidate:
+    label: "删词"
+    send: "Control+Delete"
+  Deploy:
+    command: broadcast
+    label: "ic@restore"
+    option: com.osfans.trime.action.DEPLOY
+  Down:
+    label: "↓"
+    send: Down
+    repeatable: true
+  ENVELOPE:
+    label: "信箱"
+    send: ENVELOPE
+  EXPLORER:
+    label: "浏览器"
+    send: EXPLORER
+  End:
+    label: End
+    send: End
+  Escape:
+    label: Esc
+    send: Escape
+  Escape1:
+    label: "重输"
+    send: Escape
+  F4:
+    label: "方案选单"
+    send: F4
+  Google:
+    command: run
+    label: "谷歌"
+    option: "https://www.google.com/search?q=%s"
+  Help:
+    label: "说明"
+    send: Help
+  Henkan:
+    send: Mode_switch
+    states: ["汉字", "汉字"]
+    toggle: simplification
+  Hide:
+    label: "▼"
+    send: BACK
+  Hint_switch:
+    send: Mode_switch
+    states: ["有下标", "无下标"]
+    toggle: _hide_key_hint
+  Home:
+    label: Home
+    send: Home
+  Homepage:
+    command: run
+    label: "ic@web"
+    option: "https://github.com/amzxyz/rime_wanxiang"
+    send: function
+  IME_last:
+    label: "上一输入法"
+    select: .last
+    send: LANGUAGE_SWITCH
+  IME_next:
+    label: "下一输入法"
+    select: .next
+    send: LANGUAGE_SWITCH
+  IME_switch:
+    label: "🌐"
+    send: LANGUAGE_SWITCH
+  IME_switch1:
+    label: "🌐"
+    send: LANGUAGE_SWITCH
+  Info:
+    label: "关于"
+    send: INFO
+  Insert:
+    label: Ins
+    send: Insert
+  Keyboard_26jian:
+    label: "英"
+    select: default
+    send: Eisu_toggle
+  Keyboard_last_lock:
+    label: "ic@keyboard-outline"
+    select: .last_lock
+    send: Eisu_toggle
+  Keyboard_number:
+    label: 123
+    select: number
+    send: Eisu_toggle
+  Keyboard_switch:
+    label: "键盘"
+    select: .next
+    send: Eisu_toggle
+  Control_L:
+    label: "ic@apple_keyboard_control"
+    long_click: Ctrl_Lock
+    send: Control_L
+  Ctrl_Lock:
+    label: " "
+    send: Control_L
+    shift_lock: long_click
+  Left:
+    label: "←"
+    send: Left
+    repeatable: true
+  MTApp:
+    command: run
+    label: MT
+    option: "bin.mt.plus/.Main"
+  MUSIC:
+    label: "音乐"
+    send: MUSIC
+  Menu:
+    label: "◉"
+    send: Menu
+  Mode_switch:
+    functional: false
+    send: SWITCH_CHARSET
+    states: ["中", "英"]
+    toggle: ascii_mode
+  Mode_switch_space:
+    functional: false
+    send: SWITCH_CHARSET
+    states: [" ", ascii]
+    toggle: ascii_mode
+  POWER:
+    label: "电源"
+    send: POWER
+  Page_Down:
+    label: "⇒"
+    send: Page_Down
+  Page_Up:
+    label: "⇐"
+    send: Page_Up
+  Punct_switch:
+    send: Mode_switch
+    states: ["。，", "．，"]
+    toggle: ascii_punct
+  Return:
+    label: "ic@keyboard_return"
+    send: Return
+  Return1:
+    label: "回车"
+    send: Return
+  Right:
+    label: "→"
+    send: Right
+    repeatable: true
+  SEARCH:
+    label: "搜寻"
+    send: Find
+  SLEEP:
+    label: "休眠"
+    send: SLEEP
+  Schema_settings:
+    label: "方案"
+    send: Menu
+  Schema_switch:
+    label: "下一方案"
+    send: "Control+Shift+1"
+  Search:
+    command: search
+    label: "搜索"
+    option: "%1$s"
+  Settings:
+    functional: false
+    label: "ic@tune"
+    send: SETTINGS
+  Settings_close:
+    functional: false
+    label: "ic@tune"
+    select: .default
+    send: Eisu_toggle
+  Share:
+    command: send
+    label: "分享"
+    option: "%s"
+  Shift_L:
+    label: "ic@apple_keyboard_shift"
+    long_click: Shift_L1
+    send: Shift_L
+  Shift_L1:
+    label: " "
+    send: Shift_L
+    shift_lock: long_click
+  Sync:
+    command: broadcast
+    label: "同步"
+    option: com.osfans.trime.sync
+  Tab:
+    label: "ic@keyboard_tab"
+    send: Tab
+  Theme_settings:
+    label: "ic@palette-outline"
+    option: theme
+    send: SETTINGS
+  Time:
+    command: date
+    label: "时间"
+    option: "HH:mm:ss"
+  TrimeApp:
+    command: run
+    label: "同文"
+    option: com.osfans.trime
+  TrimeCmp:
+    command: run
+    label: "同文组件"
+    option: "com.osfans.trime/.Pref"
+  Up:
+    label: "↑"
+    send: Up
+    repeatable: true
+  VOICE_ASSIST:
+    label: " "
+    send: VOICE_ASSIST
+  VOLUME_DOWN:
+    label: "音量-"
+    send: VOLUME_DOWN
+  VOLUME_MUTE:
+    label: "静音"
+    send: VOLUME_MUTE
+  VOLUME_UP:
+    label: "音量+"
+    send: VOLUME_UP
+  WebSearch:
+    command: web_search
+    label: "搜索网页"
+    option: "%4$s"
+  Wiki:
+    command: run
+    label: "维基"
+    option: "https://zh.wikipedia.org/wiki/%s"
+  Zenkaku_Hankaku:
+    send: Mode_switch
+    states: ["半角", "全角"]
+    toggle: full_shape
+  chongzhi:
+    label: "重置"
+    send: "Control+l"
+  copy:
+    label: "❐"
+    send: "Control+c"
+  copy_all:
+    label: "全誊"
+    text: "{Control+a}{Control+c}"
+  cut:
+    label: "✂"
+    send: "Control+x"
+  cut_all:
+    label: "全挪"
+    text: "{Control+a}{Control+x}"
+  dengyu:
+    label: "="
+    text: "="
+  douhao:
+    label: ","
+    text: ","
+  fancha:
+    label: "反查"
+    send: "`"
+  fanxiegang:
+    label: "\\"
+    text: "\\"
+  fanyinhao:
+    label: "`"
+    text: "`"
+  fenhao:
+    label: ";"
+    text: ";"
+  jianhao:
+    label: "-"
+    text: "-"
+  juhao:
+    label: .
+    text: .
+  kb_26jian:
+    label: "ic@keyboard"
+    select: default
+    send: Eisu_toggle
+  kb_edit:
+    label: "编辑"
+    select: edit
+    send: Eisu_toggle
+  kuaifu:
+    label: " "
+    text: ";{Left}"
+  leftyi:
+    label: "顶部"
+    send: "Control+Home"
+  liquid_keyboard_clipboard:
+    command: liquid_keyboard
+    label: "剪贴"
+    option: "剪贴"
+    send: function
+  liquid_keyboard_emoji:
+    command: liquid_keyboard
+    label: "🙂"
+    option: "中文"
+    send: function
+  liquid_keyboard_exit:
+    command: liquid_keyboard
+    label: "返回"
+    option: "-1"
+    send: function
+  liquid_keyboard_switch:
+    command: liquid_keyboard
+    label: "更多"
+    option: "更多"
+    send: function
+  menu_keyboard:
+    command: menu_keyboard
+    label: "菜单"
+    send: function
+  num0:
+    label: 0
+    send: 0
+  num1:
+    label: 1
+    send: 1
+  num2:
+    label: 2
+    send: 2
+  num3:
+    label: 3
+    send: 3
+  num4:
+    label: 4
+    send: 4
+  num5:
+    label: 5
+    send: 5
+  num6:
+    label: 6
+    send: 6
+  num7:
+    label: 7
+    send: 7
+  num8:
+    label: 8
+    send: 8
+  num9:
+    label: 9
+    send: 9
+  paste:
+    label: "▣"
+    send: "Control+v"
+  paste_text:
+    label: "贴上文本"
+    send: "Control+Shift+Alt+v"
+  pozhe:
+    label: "—"
+    text: "_"
+  redo:
+    label: "重做"
+    send: "Control+y"
+  rev:
+    label: "↶"
+    send: "Control+z"
+  rev1:
+    label: "撤销"
+    send: "Control+z"
+  rightyi:
+    label: "底部"
+    send: "Control+End"
+  select_all:
+    label: "☑"
+    send: "Control+a"
+  share_text:
+    label: "分享文本"
+    send: "Control+Alt+s"
+  shenglue:
+    label: "…"
+    text: "……"
+  space:
+    functional: false
+    label: ""
+    preview: " "
+    repeatable: false
+    send: space
+  space1:
+    functional: false
+    label: "空格"
+    repeatable: false
+    send: space
+  space2:
+    functional: false
+    label: "⎵"
+    repeatable: false
+    send: space
+  split_word:
+    label: "'分词"
+    send: apostrophe
+  top1:
+    label: "行选"
+    text: "{Home}{Shift+End}"
+  undo:
+    label: "撤销"
+    send: "Control+z"
+  xiahuaxian:
+    label: _
+    text: _
+  xiegang:
+    label: "/"
+    text: "/"
+  zaoci:
+    label: "切分"
+    text: "{Control+l}"
+  zkhy:
+    label: "]"
+    text: "]"
+  zkhz:
+    label: "["
+    text: "["
+styl:
+  bottom_key:
+    height: 40
+    key_back_color: keyboard_back_color
+  hilited_menu:
+    height: 32
+    hilited_key_back_color: hilited_menu_back_color
+    hilited_key_text_color: hilited_menu_text_color
+    key_back_color: hilited_menu_back_color
+    key_text_color: hilited_menu_text_color
+    width: 12.5
+  key:
+    hilited_key_back_color: hilited_main_back_color
+    key_back_color: main_back_color
+    width: 10
+  keynum:
+    hilited_key_back_color: hilited_main_back_color
+    key_back_color: main_back_color
+    width: 16.6
+  long_text_size:
+    key_text_size: 20
+  menu:
+    height: 32
+    hilited_key_back_color: hilited_menu_back_color
+    hilited_key_text_color: hilited_menu_text_color
+    key_back_color: menu_back_color
+    key_text_color: menu_text_color
+    width: 12.5
+  off_func:
+    hilited_key_back_color: hilited_off_sym_back_color
+    hilited_key_text_color: hilited_off_sym_text_color
+    key_back_color: off_sym_back_color
+    key_text_color: off_sym_text_color
+  off_key:
+    hilited_key_symbol_color: off_key_symbol_color
+    key_symbol_color: off_key_symbol_color
+    key_symbol_offset_x: 0
+  off_sym:
+    hilited_key_back_color: hilited_off_sym_back_color
+    key_back_color: off_sym_back_color
+    width: 16
+  unavl_off_sym:
+    hilited_key_back_color: off_sym_back_color
+    hilited_key_text_color: hilited_off_sym_back_color
+    key_back_color: off_sym_back_color
+    key_text_color: hilited_off_sym_back_color
+    width: 16
+  ywz_double_width:
+    width: 56
+  ywz_hilited_menu:
+    height: 32
+    hilited_key_back_color: hilited_menu_back_color
+    hilited_key_text_color: hilited_menu_text_color
+    key_back_color: hilited_menu_back_color
+    key_text_color: hilited_menu_text_color
+    width: 16.66
+  ywz_menu:
+    height: 32
+    hilited_key_back_color: hilited_menu_back_color
+    hilited_key_text_color: hilited_menu_text_color
+    key_back_color: menu_back_color
+    key_text_color: menu_text_color
+    width: 16.66
+style:
+  auto_caps: false
+  background_dim_amount: 0.5
+  candidate_padding: 2
+  candidate_spacing: 3
+  candidate_text_size: 20
+  candidate_text_vertical_bias: 0.1
+  candidate_use_cursor: true
+  candidate_view_height: 38
+  color_scheme: default
+  comment_height: 2
+  comment_position: right
+  comment_text_size: 12
+  comment_vertical_bias: 1
+  horizontal: true
+  horizontal_gap: 0
+  key_height: 50
+  key_long_text_size: 16
+  key_text_size: 20
+  key_width: 10
+  keyboard_height: 270
+  keyboard_height_land: 200
+  keyboard_padding: 2
+  keyboard_padding_bottom: 10
+  keyboard_padding_land: 0
+  keyboard_padding_land_bottom: 0
+  keyboard_padding_left: 10
+  keyboard_padding_right: 10
+  keyboards:
+    - .default
+    - symbols
+    - sym112
+    - sym121
+    - sym122
+    - sym151
+    - sym152
+    - sym153
+    - sym154
+    - sym155
+    - sym161
+    - sym162
+    - sym163
+    - sym164
+    - sym171
+    - sym172
+    - sym211
+    - sym212
+    - sym213
+    - sym221
+    - sym222
+    - sym223
+    - sym224
+    - sym225
+    - sym226
+    - sym227
+    - sym231
+    - sym232
+    - sym241
+    - sym242
+    - sym243
+    - sym244
+    - sym245
+    - sym251
+    - sym252
+    - sym253
+    - sym261
+    - sym262
+    - sym263
+    - sym264
+    - emoji1
+    - emoji2
+    - emoji3
+    - emoji4
+    - emoji5
+    - emoji6
+    - ywz11
+    - ywz12
+    - ywz21
+    - ywz22
+    - ywz31
+    - ywz32
+    - ywz41
+    - ywz42
+    - ywz51
+    - ywz52
+    - ywz61
+    - ywz62
+    - number
+    - edit
+  label_text_size: 19
+  latin_locale: en_US
+  layout:
+    all_phrases: false
+    alpha: 0xff
+    border: 0
+    elevation: 2
+    line_spacing: 0
+    line_spacing_multiplier: 1.2
+    margin_x: 5
+    margin_y: 1
+    max_entries: 2
+    max_height: 380
+    max_length: 15
+    max_width: 330
+    min_height: 0
+    min_length: 8
+    min_width: 32
+    movable: false
+    position: fixed
+    real_margin: 0
+    round_corner: 2
+    spacing: "-1"
+    sticky_lines: 0
+  locale: zh_CN
+  popup_bottom_margin: 3
+  popup_height: 10
+  popup_key_height: 6
+  popup_text_size: 5
+  popup_width: 40
+  proximity_correction: true
+  reset_ascii_mode: false
+  round_corner: 3
+  shadow_radius: 0
+  speech_opencc_config: t2s.json
+  symbol_text_size: 10
+  vertical_correction: "-5"
+  vertical_gap: 1
+  window:
+    - { composition: "%s", end: " ", letter_spacing: 0, start: " " }
+    - {
+        candidate: "%s",
+        comment: " %s",
+        end: "",
+        label: "%s.",
+        sep: " ",
+        start: "\n",
+      }
+tool_bar:
+  button_font:
+    - iconfont.ttf
+  button_spacing: 9
+  buttons:
+    - {
+        action: Hide,
+        background: { bg_highlight: 0x00, corner_radius: 10, type: rectangle },
+        foreground:
+          {
+            fg_highlight: 0x00,
+            fg_normal: text_color,
+            font_size: 17,
+            style: "ic@keyboard_close",
+          },
+      }
+    - {
+        action: Mode_switch,
+        background: { bg_highlight: 0x00, corner_radius: 10, type: rectangle },
+        foreground:
+          {
+            fg_highlight: 0x00,
+            fg_normal: text_color,
+            font_size: 18,
+            option_styles: ["中", "En"],
+            padding: 3,
+          },
+        size: [40, 40],
+      }
+    - {
+        action: liquid_keyboard_clipboard,
+        background: { bg_highlight: 0x00, corner_radius: 10, type: rectangle },
+        foreground:
+          {
+            fg_highlight: 0x00,
+            fg_normal: text_color,
+            font_size: 18,
+            padding: 6,
+            style: "ic@clipboard"
+          },
+        size: [45, 28],
+      }
+    - {
+        action: liquid_keyboard_emoji,
+        background: { bg_highlight: 0x00, corner_radius: 10, type: rectangle },
+        foreground:
+          {
+            fg_highlight: 0x00,
+            fg_normal: text_color,
+            font_size: 17,
+            style: "ic@emoticon",
+          },
+      }
+    - {
+        action: redo,
+        background: { bg_highlight: 0x00, corner_radius: 10, type: rectangle },
+        foreground:
+          {
+            fg_highlight: 0x00,
+            fg_normal: text_color,
+            font_size: 17,
+            style: "ic@redo",
+          },
+      }
+    - {
+        action: undo,
+        background: { bg_highlight: 0x00, corner_radius: 10, type: rectangle },
+        foreground:
+          {
+            fg_highlight: 0x00,
+            fg_normal: text_color,
+            font_size: 17,
+            style: "ic@undo",
+          },
+      }
+  clipboard_button:
+    action: liquid_keyboard_clipboard
+    background: { bg_highlight: 0x00, corner_radius: 10, type: rectangle }
+    foreground:
+      {
+        fg_highlight: 0x00,
+        fg_normal: text_color,
+        font_size: 18,
+        padding: 6,
+        style: "ic@clipboard"
+      }
+    size: [45, 28]
+  emoji_button:
+    action: liquid_keyboard_emoji
+    background: { bg_highlight: 0x00, corner_radius: 10, type: rectangle }
+    foreground:
+      {
+        fg_highlight: 0x00,
+        fg_normal: text_color,
+        font_size: 17,
+        style: "ic@emoticon",
+      }
+  hide_button:
+    action: Hide
+    background: { bg_highlight: 0x00, corner_radius: 10, type: rectangle }
+    foreground:
+      {
+        fg_highlight: 0x00,
+        fg_normal: text_color,
+        font_size: 17,
+        style: "ic@keyboard_close",
+      }
+  mode_button:
+    action: Mode_switch
+    background: { bg_highlight: 0x00, corner_radius: 10, type: rectangle }
+    foreground:
+      {
+        fg_highlight: 0x00,
+        fg_normal: text_color,
+        font_size: 18,
+        option_styles: ["中", "En"],
+        padding: 3,
+      }
+    size: [40, 40]
+  primary_button:
+    action: menu_keyboard
+    background:
+      {
+        bg_highlight: 0x00,
+        bg_normal: 0x00,
+        corner_radius: 10,
+        horizontal_inset: 2,
+        type: rectangle,
+        vertical_inset: 0,
+      }
+    foreground:
+      {
+        fg_highlight: 0x00,
+        fg_normal: text_color,
+        font_size: 17,
+        padding: 10,
+        style: "ic@dots_horizontal"         # 内置质感设计图标样式（以ic@开头）
+      }
+  redo_button:
+    action: redo
+    background: { bg_highlight: 0x00, corner_radius: 10, type: rectangle }
+    foreground:
+      {
+        fg_highlight: 0x00,
+        fg_normal: text_color,
+        font_size: 17,
+        style: "ic@redo",
+      }
+  undo_button:
+    action: undo
+    background: { bg_highlight: 0x00, corner_radius: 10, type: rectangle }
+    foreground:
+      {
+        fg_highlight: 0x00,
+        fg_normal: text_color,
+        font_size: 17,
+        style: "ic@undo",
+      }

@@ -9,9 +9,10 @@ use_preset_vocabulary: false
 import_tables:
   - moran.chars      # 自然碼單字表
   - moran.base       # 基礎詞庫
-  - moran.words      # 本方案補充詞
-  - moran.tencent    # 騰訊詞庫
-  - moran.computer   # 計算機術語
+  # - moran.words      # 本方案補充詞
+  # - moran.tencent    # 騰訊詞庫
+  # - moran.computer   # 計算機術語
+  - moran.person_name
   - moran.moe
 ...
 
