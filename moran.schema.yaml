@@ -334,7 +334,7 @@ key_binder:
   custom_bindings:
     __append:
       # 在這裏添加只在本方案中生效的按鍵綁定，如
-      # - { when: has_menu, accept: apostrophe, send: '3' }  # 單引號3選
+      - { when: has_menu, accept: comma, send: '3' }  # 單引號3選
   bindings:
     __patch:
       - :/key_binder/custom_bindings?

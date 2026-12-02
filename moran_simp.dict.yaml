@@ -433,9 +433,6 @@ import_tables:
 亿	yiry
 㑊	yiry
 酱	jdyx
-而	e
-二	e
-儿	er
 得	de
 地	de
 到	dk
@@ -459,22 +456,20 @@ import_tables:
 油	ybd
 验	yjm
 盐	yjm
-几	ji
-极	ji
 所以	sy
 所有	sy
-不	b	buad
-把	b
 吧	ba
 拔	ba
 报	bk
 包	bk
 边	bm
-变	bm
+遍	bm
+便	bm
 深	uf
 身	uf
 想	xd
 向	xd
+相	xd
 翔	xdy
 相当于	xdy
 详	xdy
@@ -501,8 +496,174 @@ import_tables:
 树	uu
 十	uia
 士	uia
-# newwords
+去	q	quts
+其	q
+前	q
+我	w	wopd
+为	w	wzdd
+无	w
+而	e
+二	e
+儿	e
+人	r	rfpd
+认	r
+让	r
+他	t	tary
+它	t	tabb
+她	t
+一	y	yiaa
+又	y	ybad
+有	y
+是	u	uiop
+试	u	uiyu
+说	u
+出	i	iuck
+称	i	ighe
+成	i
+平	p	pyaa
+片	p
+篇	p
 啊	a	aaka
+爱	a
+按	a
+三	s	sjaa
+时	s
+四	s
+的	d	debu
+大	d	daad
+对	d
+发	f	fafd
+非	f	fzaa
+分	f
+个	g	gera
+感觉	g
+过	g
+和	h	hehk
+还是	h
+好	h
+就	j	jqyj
+觉得	j
+几	j
+可	k	kedk
+可以	k
+看	k
+了	l	leaa
+来	l
+路	l
+在	z	zlut
+子	z
+走	z
+小	x	xcad
+像	x	xdrx
+下	x
+才	c	clap
+次	c	cidq
+从	c
+这	v	vezw
+之	v	vidd
+中	v
+不	b	buad
+把	b
+变	b
+你	n	nire
+哪	n
+年	n
+没	m	mzdu
+没有	m
+吗	m
+千	qm
+前面	qm
+五	wu
+物	wu
+尔	er
+耳	er
+壤	rh
+然后	rh
+如何	rh
+塔	ta
+踏	ta
+塌	ta
+由	yb
+一般	yb
+油	yb
+硕	uo
+乘	ig
+成功	ig
+城	ig
+骗	pm
+偏	pm
+翩	pm
+挨	ai
+哎	ai
+癌	ai
+安	an
+案	an
+岸	an
+思	si
+死	si
+斯	si
+堆	dv
+地址	dv
+队	dv
+份	ff
+粉	ff
+粪	ff
+国	go
+果	go
+锅	go
+号	hk
+耗	hk
+毫	hk
+极	ji
+即	ji
+既	ji
+堪	kj
+砍	kj
+槛	kj
+赖	ll
+癞	ll
+莱	ll
+录	lu
+露	lu
+鲁	lu
+揍	zb
+邹	zb
+奏	zb
+吓	xw
+希望	xw
+夏	xw
+丛	cs
+葱	cs
+匆	cs
+重	vs
+正是	vs
+种	vs
+念	nm
+你们	nm
+那么	nm
+骂	ma
+妈	ma
+嘛	ma
+收	ub
+受	ub
+手	ub
+们	mf
+麻烦	mf
+门	mf
+会	hv
+或者	hv
+回	hv
+同	ts
+通	ts
+生	ug
+声	ug
+间	jm
+减	jm
+件	jm
+叫	jc
+教	jc
+较	jc
+# newwords
 阿	aa
 啊啊啊啊	aaaa
 阿爸	aaba
@@ -728,7 +889,6 @@ A股	agu
 爱护植物	ahvw
 昂扬	ahyh
 肮脏	ahzh
-爱	ai
 矮矮	aiai
 皑皑	aiai
 癌	aib
@@ -978,7 +1138,6 @@ A股	agu
 阿莫西林	amxl
 爱慕虚荣	amxr
 爱慕已久	amyj
-按	an
 暗暗	anan
 安	anb
 暗坝	anba
@@ -7744,8 +7903,6 @@ B盘	bpj
 杯子	bzzi
 碑座	bzzo
 备足	bzzu
-才	c	clap
-次	c	cidq
 擦	ca
 擦边	cabm
 擦布	cabu
@@ -9289,7 +9446,6 @@ C++	cpp
 蹿	crz
 镩子	crzi
 从容自若	crzr
-从	cs
 丛	csa
 寸丝不挂	csbg
 葱白	csbl
@@ -9914,8 +10070,6 @@ C语言	cyy
 凑在一起	czyq
 存在一种	czyv
 操纵自如	czzr
-的	d	debu
-大	d	daad
 打	da
 大	daa
 大碍	daai
@@ -14781,8 +14935,6 @@ D盘	dpj
 嘟嘴	duzv
 堵嘴	duzv
 大受赞扬	duzy
-对	dv
-地址	dv
 对岸	dvan
 独占鳌头	dvat
 斗志昂扬	dvay
@@ -15915,7 +16067,6 @@ D盘	dpj
 电子邮箱	dzyx
 电子音乐	dzyy
 刀子嘴豆腐心	dzzx
-二	e	eraa
 恩爱夫妻	eafq
 恩爱情仇	eaqi
 而不	eb
@@ -16609,8 +16760,6 @@ E盘	epj
 摁在地上摩擦	ezdc
 嗯造果盘	ezgp
 嗯造米线	ezmx
-发	f	fafd
-非	f	fzaa
 法	fa
 方案	fa
 发暗	faan
@@ -17081,7 +17230,6 @@ E盘	epj
 分而治之	fevv
 反而无用	fewy
 菲尔兹奖	fezj
-分	ff
 付费挨骂	ffam
 分	ffb
 缝缝补补	ffbb
@@ -20347,8 +20495,6 @@ F盘	fpj
 肥皂	fzzk
 飞灾	fzzl
 飞贼	fzzz
-个	g	gera
-感觉	g
 噶	ga
 戛	gaa
 嘎巴	gaba
@@ -23053,7 +23199,6 @@ F盘	fpj
 跟你一样	gnyy
 国内最大	gnzd
 归纳总结	gnzj
-过	go
 果	goa
 锅巴	goba
 国标	gobc
@@ -25493,8 +25638,6 @@ G盘	gpj
 故作姿态	gzzt
 给足	gzzu
 挂在嘴上	gzzu
-和	h	hehk
-还是	h
 哈	ha
 哈达	hada
 哈佛	hafo
@@ -27435,7 +27578,6 @@ H股	hgu
 酣醉	hjzv
 寒假作业	hjzy
 环境资源	hjzy
-好	hk
 好啊	hkaa
 好看爱看	hkak
 毫安	hkan
@@ -29496,8 +29638,6 @@ H盘	hpj
 坏事做绝	huzj
 祸首罪魁	huzk
 婚生子女	huzn
-会	hv
-或者	hv
 虫	hva
 灰暗	hvan
 贿	hvb
@@ -30792,8 +30932,6 @@ H盘	hpj
 黑枣	hzzk
 含在嘴里	hzzl
 合作组织	hzzv
-出	i	iuck
-称	i	ighe
 差	ia
 察	iab
 插拔	iaba
@@ -31742,8 +31880,6 @@ H盘	hpj
 重复再来	ifzl
 冲锋在前	ifzq
 沉醉	ifzv
-成	ig
-成功	ig
 承	iga
 宬	igb
 称霸	igba
@@ -35036,8 +35172,6 @@ I盘	ipj
 吃枣药丸	izyw
 车载音乐	izyy
 成字字根	izzg
-就	j	jqyj
-觉得	j
 骄傲	ja
 桀骜不驯	jabx
 敬爱的老师	jadu
@@ -35239,7 +35373,6 @@ I盘	ipj
 基本组织	jbzv
 降本增效	jbzx
 酒不醉人人自醉	jbzz
-叫	jc
 湫隘	jcai
 教案	jcan
 骄傲	jcao
@@ -37568,8 +37701,6 @@ JK制服	jkvf
 尽了最大的努力	jlzl
 见龙在田	jlzt
 敬老尊贤	jlzx
-间	jm
-减	jm
 柬	jma
 建安	jman
 煎熬	jmao
@@ -41537,8 +41668,6 @@ JK制服	jkvf
 君子以厚德载物	jzyw
 君子以自强不息	jzyx
 君子一言	jzyy
-可	k	kedk
-可以	k
 卡	ka
 可爱	ka
 卡	kab
@@ -42536,7 +42665,6 @@ JK制服	jkvf
 开出租车	kizi
 客场作战	kizv
 矿产资源	kizy
-看	kj
 看吧	kjba
 会计报表	kjbb
 空军部队	kjbd
@@ -44477,7 +44605,6 @@ JK制服	jkvf
 抠字眼儿	kzye
 看在眼里	kzyl
 看走眼了	kzyl
-了	l	leaa
 拉	la
 瘌	lab
 喇叭	laba
@@ -46422,7 +46549,6 @@ JK制服	jkvf
 劳作	lkzo
 老总	lkzs
 老祖	lkzu
-来	ll
 来	lla
 癞	llb
 来吧	llba
@@ -48045,7 +48171,6 @@ JK制服	jkvf
 路途遥远	ltyy
 流通资金	ltzj
 略作	ltzo
-路	lu
 录	lua
 老鼠爱大米	luam
 凌霜傲雪	luax
@@ -49401,9 +49526,6 @@ JK制服	jkvf
 乱糟糟的	lzzd
 雷子	lzzi
 嫘祖	lzzu
-没	m	mzdu
-没有	m
-吗	ma
 马	maa
 马鞍	maan
 码表	mabc
@@ -49904,8 +50026,6 @@ JK制服	jkvf
 卖儿鬻女	meyn
 名额有限	meyx
 买二赠一	mezy
-们	mf
-麻烦	mf
 门把	mfba
 门巴	mfba
 门鼻	mfbi
@@ -53576,8 +53696,6 @@ JK制服	jkvf
 民族宗教	mzzj
 民族自决权	mzzq
 民族自治	mzzv
-你	n	nire
-哪	n
 那	na
 哪边	nab
 那本	nabf
@@ -54951,9 +55069,6 @@ JK制服	jkvf
 努力做到	nlzd
 奶子	nlzi
 奶嘴	nlzv
-年	nm
-你们	nm
-那么	nm
 廿	nma
 蔫巴	nmba
 农民伯伯	nmbb
@@ -56687,7 +56802,6 @@ JK制服	jkvf
 哦呀斯密	oysm
 呕哑嘲哳	oyvv
 偶一为之	oywv
-平	p	pyaa
 怕	pa
 琶	pab
 葩	pac
@@ -58000,7 +58114,6 @@ JK制服	jkvf
 牌子	plzi
 拍子	plzi
 排在	plzl
-片	pm
 偏爱	pmai
 偏安	pman
 蓬门荜户	pmbh
@@ -59318,8 +59431,6 @@ P站	pvj
 配子	pzzi
 配载	pzzl
 赔罪	pzzv
-去	q	quts
-其	q
 亲爱	qa
 亲爱的同学们	qadm
 亲爱的朋友	qady
@@ -60896,8 +61007,6 @@ P站	pvj
 千里走单骑	qlzq
 妻离子散	qlzs
 氢离子浓度指数	qlzu
-前	qm
-前面	qm
 欠安	qman
 骞	qmb
 铅笔	qmbi
@@ -63647,8 +63756,6 @@ P站	pvj
 潜在用户	qzyh
 蜷作一团	qzyt
 千载一时	qzyu
-人	r	rfpd
-认	r
 热爱	ra
 热爱国家	ragj
 热爱工作	ragz
@@ -64318,9 +64425,6 @@ P站	pvj
 人贵自立	rgzl
 人工造林	rgzl
 人格尊严	rgzy
-让	rh
-然后	rh
-如何	rh
 任何办法	rhbf
 任何变化	rhbh
 攘臂	rhbi
@@ -66188,8 +66292,6 @@ P站	pvj
 认贼作父	rzzf
 人在做天在看	rzzk
 人在做，天在看	rzzk
-三	s	sjaa
-时	s
 撒	sa
 卅	saa
 撒把	saba
@@ -66737,7 +66839,6 @@ P站	pvj
 似乎有些	shyx
 丧葬	shzh
 嗓子	shzi
-四	si
 丝	sia
 四处奔波	sibb
 私奔	sibf
@@ -68867,9 +68968,6 @@ P站	pvj
 三自一包	szyb
 嗓子眼儿	szye
 四则运算	szys
-他	t	tary
-它	t	tabb
-她	ta
 它	tab
 拓本	tabf
 踏板	tabj
@@ -71801,7 +71899,6 @@ P站	pvj
 团坐	trzo
 泰然自若	trzr
 坦然自若	trzr
-同	ts
 同案	tsan
 痛	tsb
 同比	tsbi
@@ -73585,8 +73682,6 @@ T恤衫	txuj
 贴在一起	tzyq
 投资业务	tzyw
 投资意向	tzyx
-是	u	uiop
-试	u	uiyu
 啥	ua
 痧	uab
 沙坝	uaba
@@ -73727,8 +73822,6 @@ T恤衫	txuj
 沙枣	uazk
 沙灾	uazl
 沙嘴	uazv
-收	ub
-受	ub
 收案	uban
 守	ubb
 手表	ubbc
@@ -75165,7 +75258,6 @@ T恤衫	txuj
 身在	ufzl
 收放自如	ufzr
 十分自然	ufzr
-生	ug
 市公安局	ugaj
 省公安厅	ugat
 深感不安	ugba
@@ -77582,7 +77674,6 @@ T恤衫	txuj
 水能载舟	unzv
 水能载舟亦能覆舟	unzv
 杀牛宰羊	unzy
-说	uo
 说吧	uoba
 说白	uobl
 蒴	uoc
@@ -79945,8 +80036,6 @@ U盘	upj
 身子一震	uzyv
 双子叶植物	uzyw
 示踪原子	uzyz
-这	v	vezw
-之	v	vidd
 炸	va
 治安案件	vaaj
 痄	vab
@@ -83613,8 +83702,6 @@ U盘	upj
 专做	vrzo
 专座	vrzo
 转租	vrzu
-中	vs
-正是	vs
 中	vsa
 钟爱	vsai
 冢	vsb
@@ -85553,8 +85640,6 @@ U盘	upj
 站在一起	vzyq
 粘在一起	vzyq
 正则引擎	vzyq
-我	w	wopd
-为	w	wzdd
 挖	wa
 瓦	waa
 窊	wab
@@ -88470,8 +88555,6 @@ U盘	upj
 问题严重	wtyv
 无土栽培	wtzp
 问题在于	wtzy
-无	wu
-吾	wu
 五	wua
 无碍	wuai
 雾霭	wuai
@@ -89905,9 +89988,7 @@ U盘	upj
 维族	wzzu
 畏罪自杀	wzzu
 畏罪	wzzv
-小	x	xcad
-像	x	xdrx
-西安	xa
+c西安	xa
 新奥尔良	xael
 西安交大	xajd
 笑傲江湖	xajh
@@ -94274,8 +94355,6 @@ U盘	upj
 象征意义	xvyy
 小镇做题家	xvzj
 行止坐卧	xvzw
-下	xw
-希望	xw
 夏	xwa
 狭隘	xwai
 兴味盎然	xwar
@@ -95585,8 +95664,6 @@ U盘	upj
 西藏自治区	xzzq
 现在暂时	xzzu
 现在怎样	xzzy
-一	y	yiaa
-又	y	ybad
 呀	ya
 亚	ya
 牙	yaa
@@ -95759,8 +95836,6 @@ U盘	upj
 雅座	yazo
 押租	yazu
 有案在身	yazu
-有	yb
-一般	yb
 由	yba
 友爱	ybai
 幽暗	yban
@@ -103522,8 +103597,6 @@ U盘	upj
 一左一右	yzyy
 优哉游哉	yzyz
 悠哉游哉	yzyz
-在	z	zlut
-子	z
 咋	za
 咋办	zabj
 杂拌	zabj
@@ -103613,7 +103686,6 @@ U盘	upj
 杂用	zays
 杂鱼	zayu
 咂嘴	zazv
-走	zb
 坐不安席	zbax
 走吧	zbba
 自爆步兵	zbbb
