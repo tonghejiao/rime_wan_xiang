@@ -467,6 +467,40 @@ import_tables:
 把	b
 吧	ba
 拔	ba
+报	bk
+包	bk
+边	bm
+变	bm
+深	uf
+身	uf
+想	xd
+向	xd
+翔	xdy
+相当于	xdy
+详	xdy
+进	jn
+近	jn
+今	jn
+但	dj
+单	dj
+家	jw
+加	jw
+起	qi
+清楚	qi
+气	qi
+如	ru
+入	ru
+做	zo
+坐	zo
+作	zo
+如果	rg
+仍	rg
+扔	rg
+书	uu
+试试	uu
+树	uu
+十	uia
+士	uia
 # newwords
 啊	a	aaka
 阿	aa
@@ -3801,7 +3835,6 @@ AVL树	avlu
 比较仔细	bjzx
 不见踪影	bjzy
 不仅在于	bjzy
-报	bk
 保安	bkan
 宝	bkb
 报靶	bkba
@@ -4643,7 +4676,6 @@ AVL树	avlu
 暴戾恣睢	blzs
 白族	blzu
 不论怎样	blzy
-边	bm
 贬	bmb
 半明半暗	bmba
 不明不白	bmbb
@@ -12060,7 +12092,6 @@ C语言	cyy
 抵罪	dizv
 大碴子味	dizw
 到处走走	dizz
-但	dj
 东京爱情故事	djau
 单	djb
 打击报复	djbf
@@ -37929,8 +37960,6 @@ JK制服	jkvf
 尖嘴	jmzv
 精满自溢	jmzy
 奸贼	jmzz
-进	jn
-今	jn
 巾	jna
 紧挨	jnai
 今年安排	jnap
@@ -40126,7 +40155,6 @@ JK制服	jkvf
 句斟字酌	jvzv
 接着奏乐接着舞	jvzw
 接着奏乐，接着舞	jvzw
-家	jw
 甲	jwa
 假案	jwan
 夹袄	jwao
@@ -60111,8 +60139,6 @@ P站	pvj
 青红皂白	qhzb
 权衡再三	qhzs
 前后左右	qhzy
-起	qi
-清楚	qi
 七	qia
 其	qib
 取长补短	qibd
@@ -64186,7 +64212,6 @@ P站	pvj
 人造	rfzk
 认作	rfzo
 认罪	rfzv
-如果	rg
 如果不会	rgbh
 如果不能	rgbn
 如果不是	rgbs
@@ -65375,7 +65400,6 @@ P站	pvj
 人体艺术	rtyu
 人头攒动	rtzd
 人体组织	rtzv
-如	ru
 女	rua
 人身安全	ruaq
 认识不到	rubd
@@ -74756,7 +74780,6 @@ T恤衫	txuj
 仕而优则学	ueyx
 摄影	ueyy
 涉足	uezu
-深	uf
 申	ufa
 深爱	ufai
 深谙	ufan
@@ -75928,7 +75951,6 @@ T恤衫	txuj
 社会组织	uhzv
 生活作息	uhzx
 社会资源	uhzy
-十	uia
 实	uib
 十八	uiba
 拾捌	uiba
@@ -78297,8 +78319,6 @@ U盘	upj
 身体语言	utyy
 石头子儿	utze
 神态自若	utzr
-书	uu
-试试	uu
 束	uua
 书案	uuan
 熟谙	uuan
@@ -90329,8 +90349,6 @@ U盘	upj
 小宗	xczs
 小组	xczu
 小嘴	xczv
-想	xd
-详	xd
 乡	xda
 相爱	xdai
 相对安静	xdaj
@@ -90729,7 +90747,6 @@ U盘	upj
 小道消息	xdxx
 想东想西	xdxx
 象形	xdxy
-翔	xdy
 象牙	xdya
 向右	xdyb
 享有	xdyb
@@ -105355,7 +105372,6 @@ U盘	upj
 在你眼前	znyq
 在那一天	znyt
 做牛做马	znzm
-做	zo
 做爱	zoai
 作案	zoan
 作罢	zoba
@@ -115031,7 +115047,6 @@ Word	wrd
 心电图	xdt
 现代文	xdw
 相对性	xdx
-相当于	xdy
 小动作	xdz
 小肚子	xdz
 秀恩爱	xea
