@@ -432,7 +432,6 @@ import_tables:
 伊	yiry
 亿	yiry
 㑊	yiry
-酱	jdyx
 得	de
 地	de
 德	de
@@ -703,6 +702,20 @@ import_tables:
 该	gl
 过来	gl
 改	gl
+运	yp
+云	yp
+差	ia
+查	ia
+够	gb
+根本	gb
+狗	gb
+冲	is
+重	is
+与	yu
+于	yu
+于是	yu
+雨	yua
+酱	jdy
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -20585,8 +20598,6 @@ F盘	fpj
 曱甴	gaza
 高傲自大	gazd
 嘎子	gazi
-够	gb
-根本	gb
 苟安	gban
 孤标傲世	gbau
 购	gbb
@@ -30966,7 +30977,6 @@ H盘	hpj
 黑枣	hzzk
 含在嘴里	hzzl
 合作组织	hzzv
-差	ia
 察	iab
 插拔	iaba
 查表	iabc
@@ -33944,7 +33954,6 @@ I盘	ipj
 穿凿	irzk
 吃人嘴软	irzr
 出入自由	irzy
-冲	is
 虫	isa
 宠爱	isai
 宠	isb
@@ -36110,7 +36119,6 @@ I盘	ipj
 进德修业	jdxy
 机电学院	jdxy
 精雕细琢	jdxz
-讲	jdy
 降压	jdya
 酱油	jdyb
 简单易懂	jdyd
@@ -99993,7 +100001,6 @@ c西安	xa
 亚欧大陆	yodl
 唷	yok
 印欧语系	yoyx
-云	yp
 一片爱心	ypax
 赟	ypb
 一篇报道	ypbd
@@ -101404,10 +101411,6 @@ c西安	xa
 月子	ytzi
 一拖再拖	ytzt
 月租	ytzu
-与	yu
-御	yu
-于是	yu
-于	yua
 预案	yuan
 原生安卓	yuav
 宇	yub
