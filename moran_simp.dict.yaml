@@ -620,9 +620,9 @@ import_tables:
 极	ji
 即	ji
 既	ji
+看见	kj
 堪	kj
 砍	kj
-槛	kj
 赖	ll
 癞	ll
 莱	ll
@@ -658,6 +658,7 @@ import_tables:
 回	hv
 同	ts
 通	ts
+痛	ts
 生	ug
 声	ug
 间	jm
@@ -748,6 +749,21 @@ import_tables:
 爪	vw
 监	jmm
 检	jmm
+快	ky
+块	ky
+满	mj
+慢	mj
+山	uj
+世界	uj
+合	he
+喝	he
+呵	hek
+拉	la
+啦	la
+提	ti
+替	ti
+转	vr
+赚	vr
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -26454,7 +26470,6 @@ G盘	gpj
 皇族	hdzu
 厚德载物	hdzw
 很大作用	hdzy
-合	he
 和蔼	heai
 河岸	hean
 贺	heb
@@ -26548,7 +26563,6 @@ G盘	gpj
 和局	heju
 阖家	hejw
 和解	hejx
-喝	hek
 贺卡	heka
 河口	hekb
 何况	hekd
@@ -44458,7 +44472,6 @@ JK制服	jkvf
 科学有效	kxyx
 康熙字典	kxzd
 开小灶了	kxzl
-快	ky
 窥一斑而知全豹	kybb
 口语表达	kybd
 柯伊伯带	kybd
@@ -44667,7 +44680,6 @@ JK制服	jkvf
 抠字眼儿	kzye
 看在眼里	kzyl
 看走眼了	kzyl
-拉	la
 瘌	lab
 喇叭	laba
 蜡笔	labi
@@ -50750,7 +50762,6 @@ JK制服	jkvf
 迷	miz
 蜜枣	mizk
 迷醉	mizv
-满	mj
 名家辈出	mjbi
 漫笔	mjbi
 慢班	mjbj
@@ -70143,7 +70154,6 @@ P站	pvj
 躺在	thzl
 烫嘴	thzv
 同化作用	thzy
-提	ti
 提案	tian
 统筹安排	tiap
 弟	tib
@@ -76552,8 +76562,6 @@ T恤衫	txuj
 失踪	uizs
 十足	uizu
 生产总值	uizv
-山	uj
-时间	uj
 山	uja
 世间安得两全法	ujaf
 世间安得双全法	ujaf
@@ -83514,7 +83522,6 @@ U盘	upj
 正确姿势	vqzu
 装腔作势	vqzu
 主情造意	vqzy
-转	vr
 专	vra
 坠入爱河	vrah
 专案	vran
