@@ -452,6 +452,7 @@ import_tables:
 着	ve
 者	ve
 制	vid
+治	vid
 汁	vid
 游	ybd
 油	ybd
@@ -676,6 +677,7 @@ import_tables:
 穿	ir
 话	hw
 花	hw
+画	hw
 跟	gf
 根	gf
 打	da
@@ -774,6 +776,9 @@ import_tables:
 搞	gk
 嗯	en
 恩	en
+只	vi
+指	vi
+知	vi
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -81927,8 +81932,6 @@ U盘	upj
 长在	vhzl
 张嘴	vhzv
 中和作用	vhzy
-只	vi
-治	vi
 止	via
 挚爱	viai
 治安	vian
