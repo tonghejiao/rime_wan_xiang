@@ -482,6 +482,7 @@ import_tables:
 单	dj
 家	jw
 加	jw
+假	jw
 起	qi
 清楚	qi
 气	qi
@@ -753,6 +754,7 @@ import_tables:
 块	ky
 满	mj
 慢	mj
+蛮	mj
 山	uj
 世界	uj
 合	he
@@ -764,6 +766,12 @@ import_tables:
 替	ti
 转	vr
 赚	vr
+朝	ik
+炒	ik
+超	ik
+佳	jwr
+高	gk
+搞	gk
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -22599,7 +22607,6 @@ F盘	fpj
 孤军作战	gjzv
 关键在于	gjzy
 关键作用	gjzy
-高	gk
 高昂	gkah
 高矮	gkai
 高傲	gkao
@@ -32994,7 +33001,6 @@ H盘	hpj
 缠足	ijzu
 馋嘴	ijzv
 穿街走巷	ijzx
-超	ik
 超拔	ikba
 超标	ikbc
 抄本	ikbf
@@ -40582,7 +40588,6 @@ JK制服	jkvf
 嫁娶	jwqu
 经外奇穴	jwqx
 嘉庆	jwqy
-假	jwr
 加热	jwre
 家人	jwrf
 佳人	jwrf
