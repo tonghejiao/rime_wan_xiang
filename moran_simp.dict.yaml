@@ -555,7 +555,7 @@ import_tables:
 来	l
 路	l
 在	z	zlut
-子	z
+再	z
 走	z
 小	x	xcad
 像	x	xdrx
@@ -606,7 +606,6 @@ import_tables:
 岸	an
 思	si
 死	si
-斯	si
 堆	dv
 地址	dv
 队	dv
@@ -716,8 +715,8 @@ import_tables:
 冲	is
 重	is
 与	yu
-于	yu
 于是	yu
+于	yu
 雨	yua
 酱	jdy
 喊	hj
@@ -779,6 +778,11 @@ import_tables:
 只	vi
 指	vi
 知	vi
+做了	zl
+共	gs
+工	gs
+完	wj
+玩	wj
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -23968,7 +23972,6 @@ G盘	gpj
 各人自扫门前雪	grzx
 个人自由	grzy
 惯贼	grzz
-共	gs
 工	gsa
 公安	gsan
 宫	gsb
@@ -87034,7 +87037,6 @@ U盘	upj
 围成一圈	wiyq
 维持原状	wiyv
 无偿援助	wiyv
-完	wj
 万	wja
 晚安	wjan
 宛	wjb
@@ -105145,7 +105147,6 @@ c西安	xa
 造作	zkzo
 遭罪	zkzv
 赃款赃物	zkzw
-再	zl
 再	zla
 在案	zlan
 尊老爱幼	zlay
