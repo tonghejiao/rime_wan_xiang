@@ -453,8 +453,8 @@ import_tables:
 制	vid
 治	vid
 汁	vid
-游	ybd
 油	ybd
+游	ybd
 验	yjm
 盐	yjm
 所以	sy
@@ -516,16 +516,12 @@ import_tables:
 她	t
 一	y	yiaa
 又	y	ybad
-有	y
 是	u	uiop
 试	u	uiyu
-说	u
 出	i	iuck
 称	i	ighe
-成	i
 平	p	pyaa
 片	p
-篇	p
 啊	a	aaka
 爱	a
 按	a
@@ -543,16 +539,12 @@ import_tables:
 过	g
 和	h	hehk
 还是	h
-好	h
 就	j	jqyj
 觉得	j
-几	j
 可	k	kedk
 可以	k
-看	k
 了	l	leaa
 来	l
-路	l
 在	z	zlut
 再	z
 走	z
@@ -570,7 +562,6 @@ import_tables:
 变	b
 你	n	nire
 哪	n
-年	n
 没	m	mzdu
 没有	m
 吗	m
@@ -587,16 +578,16 @@ import_tables:
 塔	ta
 踏	ta
 塌	ta
-由	yb
+有	yb
 一般	yb
-油	yb
-硕	uo
-乘	ig
+由	yb
+说	uo
+成	ig
 成功	ig
 城	ig
+篇	pm
 骗	pm
 偏	pm
-翩	pm
 挨	ai
 哎	ai
 癌	ai
@@ -614,21 +605,20 @@ import_tables:
 国	go
 果	go
 锅	go
+好	hk
 号	hk
 耗	hk
-毫	hk
+几	ji
 极	ji
-即	ji
-既	ji
+看	kj
 看见	kj
 堪	kj
-砍	kj
 赖	ll
 癞	ll
 莱	ll
+路	lu
 录	lu
 露	lu
-鲁	lu
 揍	zb
 邹	zb
 奏	zb
@@ -641,7 +631,7 @@ import_tables:
 重	vs
 正是	vs
 种	vs
-念	nm
+年	nm
 你们	nm
 那么	nm
 骂	ma
@@ -728,6 +718,7 @@ import_tables:
 只是	vu
 住	vu
 食	uir
+即	jie
 际	jie
 动	ds
 东	ds
