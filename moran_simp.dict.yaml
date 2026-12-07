@@ -430,7 +430,6 @@ import_tables:
 淫贼	yfzz
 仪	yiry
 伊	yiry
-亿	yiry
 㑊	yiry
 得	de
 地	de
@@ -786,6 +785,12 @@ import_tables:
 款	kr
 字	zi
 子	zi
+依	yir
+亿	yir
+这个人	vgr
+整个人	vgr
+中国人	vgr
+撰稿人	vgr
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -98193,7 +98198,6 @@ c西安	xa
 疫区	yiqu
 一切	yiqx
 疫情	yiqy
-依	yir
 艺人	yirf
 伊人	yirf
 一日	yiri
@@ -114426,10 +114430,6 @@ SD卡	sdk
 直勾勾	vgg
 中国城	vgi
 诸葛亮	vgl
-这个人	vgr
-整个人	vgr
-撰稿人	vgr
-中国人	vgr
 中国通	vgt
 这个月	vgy
 植根于	vgy
