@@ -143,17 +143,8 @@ smart:         # 整句輸入模式設置，在 top_translator 中被調用
   max_word_length: 10
   max_sentences: 2
 
-translator:
-  dictionary: moran_simp
-  db_class: tabledb
-  enable_charset_filter: false
-  enable_sentence: false
-  enable_completion: false
-  enable_user_dict: false
-  initial_quality: 100000
-
 fixed:         # 固頂輸入模式設置，在 top_translator 中被調用
-  dictionary: moran_simp
+  dictionary: moran_fixed_simp
   initial_quality: 100
   enable_completion: false
   enable_sentence: false
