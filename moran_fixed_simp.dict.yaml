@@ -539,7 +539,6 @@ import_tables:
 可	k	kedk
 可以	k
 了	l	leaa
-来	l
 在	z	zlut
 再	z
 走	z
@@ -565,6 +564,7 @@ import_tables:
 钱	qm
 五	wu
 物	wu
+午	wu
 尔	er
 耳	er
 壤	rh
@@ -581,11 +581,9 @@ import_tables:
 成功	ig
 城	ig
 篇	pm
-骗	pm
 挨	ai
 哎	ai
 安	an
-案	an
 思	si
 死	si
 堆	dv
@@ -595,7 +593,6 @@ import_tables:
 粉	ff
 粪	ff
 国	go
-果	go
 好	hk
 号	hk
 耗	hk
@@ -603,8 +600,7 @@ import_tables:
 极	ji
 看	kj
 看见	kj
-赖	ll
-癞	ll
+来	ll
 路	lu
 揍	zb
 邹	zb
@@ -678,7 +674,6 @@ import_tables:
 场	ih
 该	gl
 过来	gl
-运	yp
 云	yp
 差	ia
 查	ia
@@ -743,6 +738,8 @@ import_tables:
 朝	ik
 炒	ik
 佳	jwr
+局外人	jwr
+价	jwr
 高	gk
 搞	gk
 嗯	en
@@ -767,6 +764,156 @@ import_tables:
 额	ee
 恶	ee
 秦桧	qnhv
+支	viu
+直	viu
+伸	ufr
+什	ufr
+干	gj
+感	gj
+记	jiy
+计	jiy
+湿	uid
+师	uid
+秤	igh
+程	igh
+活	hod
+火	hod
+那	na
+拿	na
+局	juu
+居	juu
+实	uib
+室	uib
+释	uib
+拾	uif
+施	uif
+拭	uif
+级	jis
+纪	jis
+继	jis
+指	vif
+执	vif
+掷	vif
+济	jid
+剂	jid
+激	jid
+省	ugo
+胜	ugo
+限	xme
+险	xme
+剪	jmd
+剑	jmd
+渐	jmd
+英	yyc
+有一次	yyc
+营	yyc
+异	yic
+艺	yic
+击	jif
+挤	jif
+技	jif
+语	yuy
+预	yuy
+识	uiy
+诗	uiy
+置	vis
+纸	vis
+织	vis
+借	jxr
+江西人	jxr
+介	jxr
+盖	glm
+概	glm
+竟	jy
+睛	jy
+露	luy
+鲁	luy
+味	wk
+唯	wk
+京	jyw
+局域网	jyw
+敬	jyw
+线	xms
+县	xms
+葛	gec
+革	gec
+件	jmr
+掘墓人	jmr
+健	jmr
+失	uip
+氏	uip
+惊	jyx
+加一下	jyx
+径	jyx
+呗	bzk
+贝	bzk
+业	yea
+页	yea
+综	zss
+纵	zss
+伪	wzr
+伟	wzr
+积	jih
+季	jih
+息	xix
+小程序	xix
+惜	xix
+意	yix
+忆	yix
+寄	jib
+疾	jib
+众	vsr
+仲	vsr
+历	lii
+厉	lii
+罗	los
+络	los
+官	grb
+冠	grb
+悔	hvx
+惠	hvx
+慧	hvx
+舒	uuy
+叔	uuy
+付	fur
+俯	fur
+伏	fur
+愿	yrx
+怨	yrx
+候	hbr
+还不如	hbr
+侯	hbr
+河北人	hbr
+湖北人	hbr
+讯	xpyx
+询	xpyx
+舞	wur
+伍	wur
+续	xus
+绪	xus
+絮	xus
+恢	hvxh
+坛	tjt
+坦	tjt
+逼走	bizb
+鼻	bizb
+良	ldd
+凉	ldd
+永	ysd
+涌	ysd
+欠	qmd
+亲密度	qmd
+浅	qmd
+聋	lse
+隆	lse
+浸	jnd
+加拿大	jnd
+津	jnd
+傅	furc
+上床睡觉	uiuj
+饰	uiuj
+风	fg
+锋	fg
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -3643,7 +3790,6 @@ AVL树	avlu
 编程语言	biyy
 保持原样	biyy
 不成样子	biyz
-逼走	bizb
 逼仄	bize
 鼻子	bizi
 比作	bizo
@@ -7804,7 +7950,6 @@ B盘	bpj
 倍加	bzjw
 北京	bzjy
 背景	bzjy
-呗	bzk
 被扣	bzkb
 背筐	bzkd
 贝壳	bzke
@@ -17643,7 +17788,6 @@ E盘	epj
 非法组织	ffzv
 放飞自我	ffzw
 贩夫走卒	ffzz
-风	fg
 丰	fga
 富贵安康	fgak
 富国安民	fgam
@@ -19582,7 +19726,6 @@ F盘	fpj
 福寿齐天	fuqt
 负屈	fuqu
 付清	fuqy
-付	fur
 夫人	furf
 富人	furf
 怫然	furj
@@ -21269,7 +21412,6 @@ F盘	fpj
 光而不耀	geby
 胳臂	gebz
 袼褙	gebz
-葛	gec
 歌词	geci
 割草	geck
 改恶从善	gecu
@@ -22148,7 +22290,6 @@ F盘	fpj
 国产自拍	gizp
 高产作物	gizw
 观察仔细	gizx
-干	gj
 甘	gja
 国家安全部	gjab
 国际奥委会	gjah
@@ -22971,7 +23112,6 @@ F盘	fpj
 过了两天	gllt
 怪力乱神	gllu
 概率	gllv
-盖	glm
 盖帽	glmk
 概貌	glmk
 过路买卖	glmm
@@ -23692,7 +23832,6 @@ G盘	gpj
 毌	gra
 个人爱好	grah
 关爱	grai
-官	grb
 果然不错	grbc
 供认不讳	grbh
 关闭	grbi
@@ -25983,7 +26122,6 @@ G盘	gpj
 毫不起眼	hbqy
 很不情愿	hbqy
 怀璧其罪	hbqz
-候	hbr
 互不让步	hbrb
 何必如此	hbrc
 后人	hbrf
@@ -28402,7 +28540,6 @@ H股	hgu
 火并	hoby
 获	hoc
 货舱	hoch
-活	hod
 豁达	hoda
 获得	hode
 霍地	hodi
@@ -29982,7 +30119,6 @@ H盘	hpj
 会晤	hvwu
 悔之晚矣	hvwy
 回味	hvwz
-悔	hvx
 回销	hvxc
 回想	hvxd
 回席	hvxi
@@ -32028,7 +32164,6 @@ H盘	hpj
 城管	iggr
 成功	iggs
 成规	iggv
-秤	igh
 橙黄	ighd
 称号	ighk
 成活	igho
@@ -36692,7 +36827,6 @@ I盘	ipj
 己	jia
 激昂	jiah
 积案	jian
-寄	jib
 几把	jiba
 接触不到	jibd
 基本	jibf
@@ -36735,7 +36869,6 @@ I盘	ipj
 急促	jicu
 集萃	jicv
 集粹	jicv
-济	jid
 极大	jida
 箕斗	jidb
 基调	jidc
@@ -36768,7 +36901,6 @@ I盘	ipj
 疾驰而来	jiel
 绝尘而去	jieq
 继而	jier
-击	jif
 激发	jifa
 技法	jifa
 积分	jiff
@@ -36806,7 +36938,6 @@ I盘	ipj
 基础工业	jigy
 寄给	jigz
 基础工资	jigz
-积	jih
 饥荒	jihd
 集合	jihe
 嫉恨	jihf
@@ -36982,7 +37113,6 @@ I盘	ipj
 即如	jiru
 杰出人物	jirw
 坚持认为	jirw
-级	jis
 祭祀	jisi
 缉私	jisi
 祭扫	jisk
@@ -37100,7 +37230,6 @@ I盘	ipj
 机械	jixx
 记性	jixy
 畸形	jixy
-记	jiy
 挤压	jiya
 积压	jiya
 挤轧	jiya
@@ -37810,7 +37939,6 @@ JK制服	jkvf
 建材	jmcl
 健存	jmcp
 尖脆	jmcv
-剪	jmd
 简答	jmda
 剪掉	jmdc
 救命稻草	jmdc
@@ -38007,7 +38135,6 @@ JK制服	jkvf
 剪切	jmqx
 减轻	jmqy
 就目前而言	jmqy
-件	jmr
 兼任	jmrf
 贱人	jmrf
 坚韧	jmrf
@@ -38192,7 +38319,6 @@ JK制服	jkvf
 紧促	jncu
 紧蹙	jncu
 尽瘁	jncv
-浸	jnd
 筋斗	jndb
 纪念大会	jndh
 禁地	jndi
@@ -39976,7 +40102,6 @@ JK制服	jkvf
 击杀特效	jutx
 军事体育	juty
 举手投足	jutz
-局	juu
 举手	juub
 剧社	juue
 精神胜利法	juuf
@@ -40993,7 +41118,6 @@ JK制服	jkvf
 继续前行	jxqx
 结清	jxqy
 节庆	jxqy
-借	jxr
 解热	jxre
 接任	jxrf
 接壤	jxrh
@@ -41159,7 +41283,6 @@ JK制服	jkvf
 杰作	jxzo
 接嘴	jxzv
 卷吸作用	jxzy
-竟	jy
 井	jya
 敬爱	jyai
 痉	jyb
@@ -41557,7 +41680,6 @@ JK制服	jkvf
 经院哲学	jyvx
 经验主义	jyvy
 将有助于	jyvy
-京	jyw
 井蛙	jywa
 教育为本	jywb
 就依我的	jywd
@@ -41573,7 +41695,6 @@ JK制服	jkvf
 就意味着	jywv
 敬畏	jywz
 警卫	jywz
-惊	jyx
 经销	jyxc
 建言献策	jyxc
 景象	jyxd
@@ -45115,7 +45236,6 @@ JK制服	jkvf
 凉菜	ldcl
 领导才能	ldcn
 量大从优	ldcy
-良	ldd
 量大	ldda
 劳动定额	ldde
 两党	lddh
@@ -45965,7 +46085,6 @@ JK制服	jkvf
 梨花	lihw
 礼花	lihw
 黧黑	lihz
-历	lii
 利差	liia
 离愁	liib
 联产承包	liib
@@ -47342,7 +47461,6 @@ JK制服	jkvf
 落忍	lorf
 落日	lori
 落入	loru
-罗	los
 螺丝	losi
 螺蛳	losi
 啰嗦	loso
@@ -47965,7 +48083,6 @@ JK制服	jkvf
 理所当然	lsdr
 隆冬	lsds
 两三点钟	lsdv
-聋	lse
 隆恩	lsen
 拢	lsf
 露宿风餐	lsfc
@@ -48547,7 +48664,6 @@ JK制服	jkvf
 老少咸宜	luxy
 历史虚无主义	luxy
 铃声下载	luxz
-露	luy
 路由	luyb
 乱世用重典	luyd
 历史沿革	luyg
@@ -53763,7 +53879,6 @@ JK制服	jkvf
 民族宗教	mzzj
 民族自决权	mzzq
 民族自治	mzzv
-那	na
 哪边	nab
 那本	nabf
 那帮	nabh
@@ -61090,7 +61205,6 @@ P站	pvj
 潜藏	qmch
 前次	qmci
 钱财	qmcl
-欠	qmd
 钱褡	qmda
 前敌	qmdi
 签单	qmdj
@@ -70591,7 +70705,6 @@ P站	pvj
 条件所限	tjsx
 退居三线	tjsx
 填街塞巷	tjsx
-坛	tjt
 坍塌	tjta
 探头	tjtb
 弹跳	tjtc
@@ -75175,7 +75288,6 @@ T恤衫	txuj
 深切	ufqx
 申请	ufqy
 神情	ufqy
-伸	ufr
 瘆人	ufrf
 神人	ufrf
 十分热闹	ufrn
@@ -75504,7 +75616,6 @@ T恤衫	txuj
 剩女	ugnv
 甥女	ugnv
 省内	ugnz
-省	ugo
 升	ugp
 生怕	ugpa
 声旁	ugph
@@ -76105,7 +76216,6 @@ T恤衫	txuj
 社会组织	uhzv
 生活作息	uhzx
 社会资源	uhzy
-实	uib
 十八	uiba
 拾捌	uiba
 师表	uibc
@@ -76136,7 +76246,6 @@ T恤衫	txuj
 师从	uics
 侍从	uics
 上传词提	uict
-湿	uid
 十大	uida
 石雕	uidc
 失掉	uidc
@@ -76166,7 +76275,6 @@ T恤衫	txuj
 施恩	uien
 十二	uier
 时而	uier
-拾	uif
 施法	uifa
 事发	uifa
 是否	uifb
@@ -76341,7 +76449,6 @@ T恤衫	txuj
 侍女	uinv
 室内	uinz
 时	uio
-失	uip
 市场评估	uipg
 实盘	uipj
 实拍	uipl
@@ -76431,7 +76538,6 @@ T恤衫	txuj
 史上	uiuh
 实施	uiui
 事实	uiui
-上床睡觉	uiuj
 山重水复疑无路	uiul
 伸出手来	uiul
 实说	uiuo
@@ -76510,7 +76616,6 @@ T恤衫	txuj
 试下	uixw
 时下	uixw
 实行	uixy
-识	uiy
 施压	uiya
 石油	uiyb
 时辰已到	uiyd
@@ -78872,7 +78977,6 @@ U盘	upj
 说说笑笑	uuxx
 属性	uuxy
 莘莘学子	uuxz
-舒	uuy
 树丫	uuya
 生杀予夺	uuyd
 树叶	uuye
@@ -81978,7 +82082,6 @@ U盘	upj
 侄儿	vier
 正常儿童	viet
 知耻而后勇	viey
-指	vif
 执法	vifa
 脂粉	viff
 指缝	vifg
@@ -82171,7 +82274,6 @@ U盘	upj
 织染	virj
 稚弱	viro
 植入	viru
-置	vis
 滞涩	vise
 治丧	vish
 致死	visi
@@ -82191,7 +82293,6 @@ U盘	upj
 正常体温	vitw
 只听	vity
 咫尺天涯	vity
-支	viu
 治沙	viua
 制售	viub
 直爽	viud
@@ -83909,7 +84010,6 @@ U盘	upj
 衷曲	vsqu
 钟情	vsqy
 重色轻友	vsqy
-众	vsr
 诸色人等	vsrd
 众人	vsrf
 中日	vsri
@@ -87331,7 +87431,6 @@ U盘	upj
 丸子	wjzi
 文件资料	wjzl
 万箭钻心	wjzx
-味	wk
 无可辩驳	wkbb
 胃口不错	wkbc
 胃口变大	wkbd
@@ -88846,7 +88945,6 @@ U盘	upj
 误区	wuqu
 万水千山	wuqu
 无情	wuqy
-舞	wur
 物是人非	wurf
 无人	wurf
 五日	wuri
@@ -89917,7 +90015,6 @@ U盘	upj
 无足轻重	wzqv
 畏怯	wzqx
 外资企业	wzqy
-伪	wzr
 为人	wzrf
 伟人	wzrf
 蔚然	wzrj
@@ -91797,7 +91894,6 @@ c西安	xa
 喜出望外	xiww
 细微	xiwz
 席位	xiwz
-息	xix
 细小	xixc
 细想	xixd
 西厢	xixd
@@ -92328,7 +92424,6 @@ c西安	xa
 限度	xmdu
 厦门大学	xmdx
 限定	xmdy
-限	xme
 限额	xmee
 险恶	xmee
 玄冥二老	xmel
@@ -92496,7 +92591,6 @@ c西安	xa
 陷入	xmru
 项目任务	xmrw
 项目如下	xmrx
-线	xms
 朽木死灰	xmsh
 闲散	xmsj
 消磨时间	xmsj
@@ -94133,7 +94227,6 @@ c西安	xa
 新手任务	xurw
 学生入学	xurx
 销售人员	xury
-续	xus
 形势所迫	xusp
 刑事诉讼	xuss
 学术搜索	xuss
@@ -96854,7 +96947,6 @@ c西安	xa
 一肚子坏水	ydzu
 越冬作物	ydzw
 也	ye
-业	yea
 也罢	yeba
 引而不发	yebf
 夜奔	yebf
@@ -97937,7 +98029,6 @@ c西安	xa
 遗传变异	yiby
 一倍	yibz
 以北	yibz
-异	yic
 臆测	yice
 一层	yicg
 一次	yici
@@ -98288,7 +98379,6 @@ c西安	xa
 以为	yiwz
 意味	yiwz
 依偎	yiwz
-意	yix
 一笑	yixc
 艺校	yixc
 意向	yixd
@@ -100799,7 +100889,6 @@ c西安	xa
 原味	yrwz
 原委	yrwz
 音容宛在	yrwz
-愿	yrx
 院校	yrxc
 原想	yrxd
 院系	yrxi
@@ -100895,7 +100984,6 @@ c西安	xa
 庸才	yscl
 用错	ysco
 永存	yscp
-永	ysd
 勇斗	ysdb
 用掉	ysdc
 用的	ysde
@@ -101922,7 +102010,6 @@ c西安	xa
 以身相许	yuxx
 余兴	yuxy
 艺术学院	yuxy
-语	yuy
 摇身一变	yuyb
 有失有得	yuyd
 渔业	yuye
@@ -102934,7 +103021,6 @@ c西安	xa
 以怨报怨	yyby
 营养不足	yybz
 远远不足	yybz
-英	yyc
 郁郁葱葱	yycc
 英语词典	yycd
 踊跃参加	yycj
@@ -105969,7 +106055,6 @@ c西安	xa
 宗人	zsrf
 纵然	zsrj
 纵容	zsrs
-综	zss
 祖孙三代	zssd
 子孙三代	zssd
 棕色	zsse
@@ -110266,9 +110351,6 @@ git	git
 很别扭	hbn
 黑白片	hbp
 回不去	hbq
-还不如	hbr
-河北人	hbr
-湖北人	hbr
 还不是	hbs
 好半天	hbt
 河北省	hbu
@@ -111186,10 +111268,8 @@ git	git
 教练员	jly
 举例子	jlz
 健美操	jmc
-掘墓人	jmr
 佳木斯	jms
 几秒钟	jmv
-加拿大	jnd
 纪念品	jnp
 加农炮	jnp
 几年前	jnq
@@ -111294,7 +111374,6 @@ git	git
 就为了	jwl
 几万年	jwn
 界外球	jwq
-局外人	jwr
 家务事	jwu
 健忘症	jwv
 加微信	jwx
@@ -111305,7 +111384,6 @@ git	git
 解析器	jxq
 交响曲	jxq
 阶下囚	jxq
-江西人	jxr
 江西省	jxu
 吉祥物	jxw
 局限性	jxx
@@ -111324,8 +111402,6 @@ git	git
 交易所	jys
 绝缘体	jyt
 加油站	jyv
-局域网	jyw
-加一下	jyx
 基因组	jyz
 尖子班	jzb
 极坐标	jzb
@@ -112983,7 +113059,6 @@ PVP	pvp
 前列腺	qlx
 千里眼	qly
 清凉油	qly
-亲密度	qmd
 清明节	qmj
 全面屏	qmp
 曲面屏	qmp
@@ -115254,7 +115329,6 @@ Word	wrd
 兴冲冲	xii
 宣传片	xip
 吸尘器	xiq
-小程序	xix
 性价比	xjb
 现阶段	xjd
 心劲儿	xje
@@ -116018,7 +116092,6 @@ Word	wrd
 亚细亚	yxy
 一向以	yxy
 一下子	yxz
-有一次	yyc
 有一点	yyd
 一月份	yyf
 有一个	yyg
