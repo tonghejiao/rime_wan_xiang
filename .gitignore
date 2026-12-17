@@ -4,3 +4,6 @@
 installation.yaml
 *.userdb
 user.yaml
+/aime/
+/aime.custom.yaml
+/trash/
