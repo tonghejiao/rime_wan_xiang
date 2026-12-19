@@ -932,6 +932,12 @@ import_tables:
 驾	jwm
 格	gem
 阁	gem
+薇	wzc
+尉	wzc
+尸	uiv
+筮	uiv
+雕	dcv
+貂	dcv
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -11176,7 +11182,6 @@ C语言	cyy
 雕饰	dcui
 吊扇	dcuj
 断层式领先	dcux
-雕	dcv
 掉渣	dcva
 吊装	dcvd
 吊着	dcve
@@ -76556,7 +76561,6 @@ T恤衫	txuj
 试水	uiuv
 失水	uiuv
 生产实习	uiux
-筮	uiv
 使诈	uiva
 实轴	uivb
 时装	uivd
@@ -89850,7 +89854,6 @@ U盘	upj
 胃病	wzby
 违背	wzbz
 乌孜别克族	wzbz
-薇	wzc
 未曾	wzcg
 味噌	wzcg
 为此	wzci
