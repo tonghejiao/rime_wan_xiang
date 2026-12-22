@@ -561,7 +561,6 @@ import_tables:
 吗	m
 千	qm
 前面	qm
-钱	qm
 五	wu
 物	wu
 午	wu
@@ -575,7 +574,7 @@ import_tables:
 塌	ta
 有	yb
 一般	yb
-由	yb
+由	ybo
 说	uo
 成	ig
 成功	ig
@@ -617,7 +616,7 @@ import_tables:
 妈	ma
 收	ub
 受	ub
-手	ub
+手	ubo
 们	mf
 麻烦	mf
 门	mf
@@ -982,6 +981,45 @@ import_tables:
 趋	quz
 贤	xmb
 宪	xmb
+符	fuv
+弗	fuv
+妹	mzn
+媒	mzn
+宫	gsb
+贡	gsb
+误	wuy
+雾	wuy
+拳	qrj
+情人节	qrj
+券	qrj
+务	wuw
+微生物	wuw
+吾	wuw
+府	fug
+腐	fug
+欲	yuq
+狱	yuq
+捷	jxf
+揭	jxf
+守	ubb
+瘦	ubb
+践	jmzj
+迁	qmz
+遣	qmz
+消	xcd
+削	xcd
+有说有笑	yuyx
+豫	yuyx
+誉	yuyxo
+鱼	yud
+渔	yud
+蔡	clcj
+往	wh
+汪	wh
+履	lvuf
+姊	zinz
+勿	wug
+巫	wug
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -19646,7 +19684,6 @@ F盘	fpj
 夫妇	fufu
 分身乏术	fufu
 付费	fufz
-府	fug
 发生改变	fugb
 放声高歌	fugg
 放声歌唱	fugi
@@ -19848,7 +19885,6 @@ F盘	fpj
 附属	fuuu
 赋税	fuuv
 腹水	fuuv
-符	fuv
 福州	fuvb
 服装	fuvd
 扶着	fuve
@@ -24160,7 +24196,6 @@ G盘	gpj
 惯贼	grzz
 工	gsa
 公安	gsan
-宫	gsb
 工本	gsbf
 工笔	gsbi
 公办	gsbj
@@ -40979,7 +41014,6 @@ JK制服	jkvf
 解饿	jxee
 继续恶化	jxeh
 姐儿	jxer
-捷	jxf
 揭发	jxfa
 机械风暴	jxfb
 继续奋斗	jxfd
@@ -53793,7 +53827,6 @@ JK制服	jkvf
 美则美矣	mzmy
 民族命运	mzmy
 妹妹	mzmz
-妹	mzn
 没能	mzng
 美男	mznj
 每年	mznm
@@ -61555,7 +61588,6 @@ P站	pvj
 骑马与砍杀	qmyu
 全民义务	qmyw
 倩影	qmyy
-迁	qmz
 前奏	qmzb
 欠揍	qmzb
 谴责	qmze
@@ -62220,7 +62252,6 @@ P站	pvj
 犬齿	qrii
 确认产权	qriq
 悄然出现	qrix
-拳	qrj
 全角	qrjc
 拳脚	qrjc
 清热解毒	qrjd
@@ -74048,7 +74079,6 @@ T恤衫	txuj
 沙灾	uazl
 沙嘴	uazv
 收案	uban
-守	ubb
 手表	ubbc
 上半部分	ubbf
 手臂	ubbi
@@ -86810,7 +86840,6 @@ U盘	upj
 王顾左右而言他	wgzt
 闻过则喜	wgzx
 违规作业	wgzy
-往	wh
 王	wha
 呜呼哀哉	whaz
 网吧	whba
@@ -88817,7 +88846,6 @@ U盘	upj
 无视风险	wufx
 卫生防疫	wufy
 无非	wufz
-勿	wug
 污垢	wugb
 五个	wuge
 五更	wugg
@@ -89075,7 +89103,6 @@ U盘	upj
 捂住	wuvu
 万兽之王	wuvw
 温水煮青蛙	wuvw
-务	wuw
 无望	wuwh
 五万	wuwj
 万寿无疆	wuwj
@@ -89115,7 +89142,6 @@ U盘	upj
 五行	wuxy
 温室效应	wuxy
 温声细语	wuxy
-误	wuy
 乌鸦	wuya
 无忧	wuyb
 午时已到	wuyd
@@ -90346,7 +90372,6 @@ c西安	xa
 小错	xcco
 小村	xccp
 小葱	xccs
-消	xcd
 小调	xcdc
 晓得	xcde
 小弟	xcdi
@@ -96285,7 +96310,6 @@ c西安	xa
 药不能停	ybnt
 也不能说	ybnu
 幼女	ybnv
-有	ybo
 釉	ybp
 邮票	ybpc
 友朋	ybpg
@@ -101591,7 +101615,6 @@ c西安	xa
 远胜从前	yucq
 一手操作	yucz
 一手操纵	yucz
-鱼	yud
 意识淡泊	yudb
 语调	yudc
 应声倒地	yudd
@@ -101849,7 +101872,6 @@ c西安	xa
 玉璞	yupu
 延时喷雾	yupw
 玉佩	yupz
-欲	yuq
 有啥区别	yuqb
 以示清白	yuqb
 野兽前辈	yuqb
@@ -102083,7 +102105,6 @@ c西安	xa
 又是一种	yuyv
 也是因为	yuyw
 远胜于我	yuyw
-有说有笑	yuyx
 莺声燕语	yuyy
 亦师亦友	yuyy
 也是一样	yuyy
@@ -113121,7 +113142,6 @@ PVP	pvp
 全球化	qqh
 氢气球	qqq
 全球性	qqx
-情人节	qrj
 去死吧	qsb
 去送吧	qsb
 遣散费	qsf
@@ -115081,7 +115101,6 @@ Word	wrd
 卫生球	wuq
 维生素	wus
 我是谁	wuu
-微生物	wuw
 无障碍	wva
 物质波	wvb
 无政府	wvf
