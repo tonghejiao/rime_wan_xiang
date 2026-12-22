@@ -501,7 +501,6 @@ import_tables:
 无	w
 而	e
 二	e
-儿	e
 人	r	rfpd
 认	r
 他	t	tary
@@ -517,7 +516,6 @@ import_tables:
 片	p
 啊	a	aaka
 爱	a
-按	a
 三	s	sjaa
 时	s
 的	d	debu
@@ -551,13 +549,12 @@ import_tables:
 哪	n
 没	m	mzdu
 没有	m
-吗	m
 千	qm
 前面	qm
 五	wu
 物	wu
 午	wu
-尔	er
+儿	er
 耳	er
 让	rh
 然后	rh
@@ -574,7 +571,7 @@ import_tables:
 篇	pm
 挨	ai
 哎	ai
-安	an
+按	an
 四	si
 死	si
 对	dv
@@ -605,8 +602,7 @@ import_tables:
 种	vs
 年	nm
 你们	nm
-骂	ma
-妈	ma
+吗	ma
 收	ub
 受	ub
 手	ubo
@@ -622,7 +618,6 @@ import_tables:
 声	ug
 间	jm
 减	jm
-件	jm
 叫	jc
 教	jc
 较	jc
@@ -825,7 +820,7 @@ import_tables:
 革	gec
 件	jmr
 掘墓人	jmr
-健	jmr
+健	jmrj
 失	uip
 氏	uip
 惊	jyx
