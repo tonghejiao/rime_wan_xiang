@@ -22,9 +22,9 @@ style:
   translucency: true      # 透明度總開關
 
   # 淺色主题
-  color_scheme: wechat
+  color_scheme: mine
   # 深色主题
-  color_scheme_dark: wechat_dark
+  color_scheme_dark: mine
 
   # 默認界面設置 (會被具體主題覆寫)
   font_point: 14
@@ -39,6 +39,25 @@ style:
 preset_color_schemes:
   native:
     name: 系統配色
+ 
+  mine:
+    name: '微信' # 配色取自微信键盘
+    author: zsakvo
+    back_color: 0xEDEEEE
+    border_height: 0
+    border_width: 8
+    candidate_format: '%c %@ '
+    comment_text_color: 0x999999
+    corner_radius: 5
+    hilited_corner_radius: 5
+    font_face: PingFangSC
+    font_point: 19
+    hilited_candidate_back_color: 0xD85900
+    hilited_candidate_text_color: 0xFFFFFF
+    candidate_list_layout: linear
+    inline_preedit: true
+    label_font_point: 12
+    text_color: 0x424242
 
   aqua:
     name: 碧水／Aqua
