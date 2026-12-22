@@ -615,7 +615,6 @@ import_tables:
 你们	nm
 骂	ma
 妈	ma
-嘛	ma
 收	ub
 受	ub
 手	ub
@@ -941,7 +940,6 @@ import_tables:
 集	jiv
 籍	jiv
 利	lih
-黎	lih
 柱	vum
 驻	vum
 株	vum
@@ -973,6 +971,17 @@ import_tables:
 净	jyd
 泾	jyd
 歼	jmdq
+售	ubkv
+羽	yuxxo
+御	yuxxo
+胞	bkob
+黎	liur
+震	vfy
+诊	vfy
+趣	quz
+趋	quz
+贤	xmb
+宪	xmb
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -63024,7 +63033,6 @@ P站	pvj
 欺上压下	quyx
 前世有缘	quyy
 青山依旧在	quyz
-趣	quz
 取走	quzb
 驱走	quzb
 曲子	quzi
@@ -81428,7 +81436,6 @@ U盘	upj
 账房先生	vfxu
 朝发夕至	vfxv
 振兴	vfxy
-震	vfy
 镇压	vfya
 真有	vfyb
 招蜂引蝶	vfyd
@@ -92404,7 +92411,6 @@ c西安	xa
 见	xma
 险隘	xmai
 项目安排	xmap
-贤	xmb
 性命不保	xmbb
 项目编号	xmbh
 闲笔	xmbi
