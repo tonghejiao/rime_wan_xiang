@@ -837,7 +837,7 @@ import_tables:
 众	vsr
 仲	vsr
 历	lii
-厉	lii
+厉	liiw
 罗	los
 络	los
 官	grb
@@ -1012,6 +1012,7 @@ import_tables:
 唯	wkk
 我看看	wkk
 近	jnf
+遥	ykzf
 # newwords
 阿	aa
 啊啊啊啊	aaaa
