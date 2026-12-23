@@ -435,7 +435,6 @@ import_tables:
 地	de
 德	de
 到	dk
-道	dk
 事	ui
 时常	ui
 理	liw
@@ -520,6 +519,7 @@ import_tables:
 时	s
 的	d	debu
 大	d	daad
+对	d
 发	f	fafd
 非	f	fzaa
 个	g	gera
@@ -574,7 +574,7 @@ import_tables:
 按	an
 四	si
 死	si
-对	dv
+堆	dv
 地址	dv
 队	dv
 分	ff
@@ -595,8 +595,6 @@ import_tables:
 希望	xw
 夏	xw
 丛	cs
-葱	cs
-匆	cs
 中	vs
 正是	vs
 种	vs
@@ -1009,6 +1007,10 @@ import_tables:
 勿	wug
 巫	wug
 重	vsk
+总	zs
+宗	zs
+道	dkd
+纛	dkd
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -12985,7 +12987,6 @@ C语言	cyy
 悼词	dkci
 稻草	dkck
 倒彩	dkcl
-纛	dkd
 到达	dkda
 地空导弹	dkdd
 道德	dkde
@@ -106006,7 +106007,6 @@ c西安	xa
 做人做事	zrzu
 责任在我	zrzw
 自然资源	zrzy
-总	zs
 走私案件	zsaj
 宗	zsb
 自损八百	zsbb
