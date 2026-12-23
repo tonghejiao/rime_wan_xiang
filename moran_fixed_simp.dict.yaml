@@ -460,7 +460,6 @@ import_tables:
 八	ba
 拔	ba
 报	bk
-包	bk
 边	bm
 遍	bm
 深	uf
@@ -673,7 +672,6 @@ import_tables:
 条	tc
 跳	tc
 闹	nk
-脑	nk
 主	vu
 只是	vu
 使	uir
@@ -716,12 +714,10 @@ import_tables:
 转	vr
 赚	vr
 朝	ik
-炒	ik
 佳	jwr
 局外人	jwr
 价	jwr
 高	gk
-搞	gk
 嗯	en
 恩	en
 只	vi
@@ -809,7 +805,6 @@ import_tables:
 露	luy
 鲁	luy
 味	wk
-唯	wk
 京	jyw
 局域网	jyw
 敬	jyw
@@ -826,7 +821,7 @@ import_tables:
 加一下	jyx
 径	jyx
 呗	bzk
-贝	bzk
+贝	bzkr
 业	yea
 页	yea
 综	zss
@@ -1017,6 +1012,8 @@ import_tables:
 远	yr
 圆	yr
 园	yr
+唯	wkk
+我看看	wkk
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -107930,7 +107927,6 @@ c西安	xa
 慰藉	wkjx
 未接	wkjx
 未经	wkjy
-喂	wkk
 胃口	wkkb
 未可	wkke
 围垦	wkkf
@@ -114979,7 +114975,6 @@ SD卡	sdk
 文件名	wjm
 万金油	wjy
 伪君子	wjz
-我看看	wkk
 乌克兰	wkl
 胃扩张	wkv
 伪科学	wkx
