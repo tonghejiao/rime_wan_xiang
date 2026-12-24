@@ -473,7 +473,6 @@ import_tables:
 进	jn
 今	jn
 但	dj
-单	dj
 家	jw
 加	jw
 假	jw
@@ -665,7 +664,6 @@ import_tables:
 于	yua
 雨	yua
 酱	jdy
-喊	hj
 汗	hj
 条	tc
 跳	tc
@@ -679,16 +677,13 @@ import_tables:
 动	ds
 东	ds
 难	nj
-南	nj
 系	xi
 西	xi
 被	bz
 背	bz
 北	bz
 眼	yj
-演	yj
-沿	yjd
-淹	yjd
+演	yjd
 雅加达	yjd
 水	uv
 甚至	uv
@@ -699,7 +694,6 @@ import_tables:
 快	ky
 块	ky
 满	mj
-慢	mj
 山	uj
 世界	uj
 合	he
@@ -724,7 +718,6 @@ import_tables:
 共	gs
 工	gs
 完	wj
-玩	wj
 宽	kr
 款	kr
 字	zi
@@ -743,7 +736,6 @@ import_tables:
 伸	ufr
 什	ufr
 干	gj
-感	gj
 记	jiy
 计	jiy
 湿	uid
@@ -971,7 +963,7 @@ import_tables:
 雾	wuy
 拳	qrj
 情人节	qrj
-券	qrj
+券	qrdj
 务	wuw
 微生物	wuw
 吾	wukw
