@@ -573,8 +573,8 @@ import_tables:
 地址	dv
 队	dv
 分	ff
-粉	ff
-粪	ff
+份	ff
+粪	ffmg
 过	go
 好	hk
 几	ji
@@ -930,7 +930,7 @@ import_tables:
 缴	jcs
 绞	jcs
 贯	grm
-棺	grm
+棺	grmg
 滔	tkdj
 危	wzd
 渭	wzd
@@ -1004,6 +1004,9 @@ import_tables:
 不是	bu
 晶	jyoo
 燧	svhs
+搏	boff
+源	yrd
+渊	yrd
 # newwords
 # 阿	aa
 啊啊啊啊	aaaa
@@ -100655,7 +100658,6 @@ c西安	xa
 隐忍不言	yrby
 用人不疑，疑人不用	yrby
 苑	yrc
-源	yrd
 远大	yrda
 圆雕	yrdc
 一人得道	yrdd
