@@ -643,7 +643,6 @@ import_tables:
 九	jq
 进去	jq
 树	uum
-术	uum
 梳	uum
 长	ih
 场	ih
@@ -760,7 +759,6 @@ import_tables:
 掷	vif
 济	jid
 剂	jid
-激	jid
 省	ugo
 胜	ugo
 限	xme
@@ -1011,6 +1009,8 @@ import_tables:
 逸	yiz
 存	cp
 村	cp
+忌	jixj
+悸	jixjo
 # newwords
 阿	aa
 啊啊啊啊	aaaa
