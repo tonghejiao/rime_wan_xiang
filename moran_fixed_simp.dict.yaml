@@ -766,10 +766,8 @@ import_tables:
 险	xme
 剪	jmd
 剑	jmd
-渐	jmd
 英	yyc
 有一次	yyc
-营	yyc
 异	yic
 艺	yic
 击	jif
@@ -1005,8 +1003,9 @@ import_tables:
 遥	ykzf
 不是	bu
 晶	jyoo
+燧	svhs
 # newwords
-阿	aa
+# 阿	aa
 啊啊啊啊	aaaa
 阿爸	aaba
 阿伯	aabo
