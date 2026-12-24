@@ -551,7 +551,7 @@ import_tables:
 前面	qm
 五	wu
 物	wu
-午	wu
+午	wuur
 儿	er
 耳	er
 让	rh
@@ -974,7 +974,7 @@ import_tables:
 券	qrj
 务	wuw
 微生物	wuw
-吾	wuw
+吾	wukw
 府	fug
 腐	fug
 欲	yuq
@@ -1014,6 +1014,7 @@ import_tables:
 我看看	wkk
 近	jnf
 遥	ykzf
+不是	bu
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -6349,7 +6350,6 @@ B盘	bpj
 不太一样	btyy
 标题音乐	btyy
 不太赞成	btzi
-补	bu
 卜	bua
 表示哀悼	buad
 不安	buan
