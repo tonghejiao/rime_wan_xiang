@@ -489,17 +489,19 @@ import_tables:
 士	uia
 去	q	quts
 其	q
-前	q
+前	qj
+全局	qj
 我	w	wopd
 为	w	wzdd
-无	w
+无	wo
 而	e
 二	e
 人	r	rfpd
 认	r
 他	t	tary
 它	t	tabb
-她	t
+她	tn
+太难	tn
 一	y	yiaa
 又	y	ybad
 是	u	uiop
@@ -514,7 +516,6 @@ import_tables:
 时	s
 的	d	debu
 大	d	daad
-对	d
 发	f	fafd
 非	f	fzaa
 个	g	gera
@@ -528,18 +529,15 @@ import_tables:
 了	l	leaa
 在	z	zlut
 再	z
-走	z
 小	x	xcad
 像	x	xdrx
-下	x
+下	xo
 才	c	clap
 次	c	cidq
-从	c
 这	v	vezw
 之	v	vidd
 不	b	buad
 把	b
-变	b
 你	n	nire
 哪	n
 没	m	mzdu
@@ -569,9 +567,8 @@ import_tables:
 按	an
 四	si
 死	si
-堆	dv
+对	dv
 地址	dv
-队	dv
 分	ff
 份	ff
 粪	ffmg
@@ -584,12 +581,12 @@ import_tables:
 看见	kj
 来	ll
 路	lu
+走	zb
 揍	zb
-邹	zb
-奏	zb
 吓	xw
 希望	xw
 夏	xw
+从	cs
 丛	cs
 中	vs
 正是	vs
@@ -615,7 +612,6 @@ import_tables:
 教	jc
 些	xx
 谢谢	xx
-写	xx
 传	ir
 承认	ir
 穿	ir
@@ -1015,6 +1011,7 @@ import_tables:
 瀑	pudb
 匣	xwkj
 呷	xwkjo
+佳	jwrg
 # newwords
 阿	aa
 啊啊啊啊	aaaa
@@ -60895,7 +60892,6 @@ P站	pvj
 起早	qizk
 骑在	qizl
 起租	qizu
-全局	qj
 七借八凑	qjbc
 奇迹般地	qjbd
 奇迹般的	qjbd
@@ -71641,7 +71637,6 @@ P站	pvj
 天灾	tmzl
 天尊	tmzp
 天足	tmzu
-太难	tn
 太牛逼了	tnbl
 头脑不清	tnbq
 糖尿病人	tnbr
@@ -88220,7 +88215,6 @@ U盘	upj
 为你自豪	wnzh
 万念杂陈	wnzi
 唯女子与小人难养也	wnzy
-我	wo
 窝	wob
 窝边	wobm
 握别	wobx
@@ -107322,7 +107316,6 @@ c西安	xa
 湘绣	xdxo
 纤秀	xmxo
 新秀	xnxo
-修	xo
 宿	xob
 袖标	xobc
 休班	xobj
