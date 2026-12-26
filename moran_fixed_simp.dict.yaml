@@ -615,7 +615,8 @@ import_tables:
 穿	ir
 话	hw
 花	hw
-画	hw
+画	hwt
+环烷烃	hwt
 跟	gf
 根	gf
 打	da
@@ -773,7 +774,6 @@ import_tables:
 纸	vis
 借	jxr
 江西人	jxr
-介	jxr
 盖	glm
 概	glm
 竟	jy
@@ -114229,7 +114229,6 @@ git	git
 好无聊	hwl
 哈瓦那	hwn
 核武器	hwq
-环烷烃	hwt
 红外线	hwx
 画外音	hwy
 还行吧	hxb
